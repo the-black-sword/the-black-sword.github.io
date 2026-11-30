@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Dual-Axis Tourbillon — The Star Croft</title>
+  <meta name="description" content="A 3D-printed, spring-driven dual-axis tourbillon, its cage turning in two planes at once, filmed in time-lapse and slow motion on the Maker's Bench.">
+  <meta property="og:title" content="The Dual-Axis Tourbillon — The Star Croft">
+  <meta property="og:image" content="https://marcusaldenmeredith.com/share.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body class="fade-in">
+<style>
+.films { display:flex; flex-wrap:wrap; gap:1.4rem; margin:1.2rem 0 0.6rem; }
+.film { flex:1 1 240px; max-width:320px; }
+.film .frame { position:relative; aspect-ratio:9/16; background:#000; border:1px solid rgba(201,162,74,0.3); }
+.film iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.film h3 { font-weight:500; color:var(--gold-bright); font-size:1.15rem; margin:0.6rem 0 0.1rem; }
+.film p { font-size:1rem; }
+.label { border:1px solid rgba(201,162,74,0.35); background:rgba(23,19,13,0.75); padding:1rem 1.2rem; margin:1rem 0 1.4rem; max-width:46rem; }
+.label dl { display:grid; grid-template-columns:max-content 1fr; gap:0.25rem 1.2rem; font-size:1rem; }
+.label dt { color:var(--gold); font-style:italic; }
+.machine { display:flex; flex-wrap:wrap; gap:1.5rem; align-items:flex-start; margin:1rem 0; }
+.machine canvas { width:min(100%,520px); aspect-ratio:1; background:#0b0a08; border:1px solid rgba(201,162,74,0.3); }
+.controls { flex:1 1 240px; display:flex; flex-direction:column; gap:0.9rem; }
+.controls label { display:block; font-size:1rem; color:var(--gold); }
+.controls label span.v { color:var(--cream); }
+.controls input[type=range] { display:block; width:100%; margin-top:0.2rem; accent-color:var(--gold); }
+.controls .readout { font-size:1.05rem; color:var(--cream); border-top:1px solid rgba(201,162,74,0.25); padding-top:0.6rem; }
+.controls .row { display:flex; flex-wrap:wrap; gap:0.5rem; }
+.controls .button-door { font-size:0.8rem; padding:0.45rem 0.9rem; }
+.eq { font-style:italic; font-size:1.15rem; color:var(--gold-bright); margin:0.6rem 0 1rem; line-height:1.9; }
+</style>
+  <div class="study">
+    <nav class="crumbs" aria-label="Where you are"><a href="entry.html">The Star Croft</a><span>&rsaquo;</span><a href="observatory.html">The Observatory</a><span>&rsaquo;</span><a href="makers-bench.html">The Maker&rsquo;s Bench</a><span>&rsaquo;</span>The Dual-Axis Tourbillon</nav>
+    <header>
+      <p class="moniker">The Maker&rsquo;s Bench &middot; Specimen II</p>
+      <h1>The Dual-Axis Tourbillon</h1>
+      <p class="lead">A whirlwind within a whirlwind: a cage that turns inside another turning cage.</p>
+    </header>
+    <main>
+      <div class="label"><dl>
+        <dt>Object</dt><dd>Dual-axis tourbillon, a spring-driven kinetic model</dd>
+        <dt>Maker</dt><dd>VelorianWillowCraft (an Etsy shop, now closed)</dd>
+        <dt>Materials</dt><dd>3D-printed polymer, in white and black</dd>
+        <dt>Power</dt><dd>A wound spring</dd>
+      </dl></div>
+
+      <h2>How it works</h2>
+      <p>Breguet&rsquo;s tourbillon of 1801 turns the escapement around a single axis. That evens out gravity&rsquo;s pull as the cage turns, but only in one plane. A dual-axis tourbillon goes a step further: the inner cage spins on one axis, while the frame that carries it turns on a second axis set at an angle to the first. Over time the balance wheel is carried through nearly every orientation, not just those around a single circle.</p>
+      <p>It is, in the most literal sense, circles riding upon circles, the same idea as Ptolemy&rsquo;s epicycles and the Spirograph wheel, built in three dimensions.</p>
+      <p>That this one was 3D printed and assembled by hand, and that it runs at all, says something about how far home making has come. Fine watchmakers build these in steel and titanium at a scale measured in millimetres; this model makes the same motion large enough to follow with the eye.</p>
+
+      <h2>On film</h2>
+      <p class="note">Slow motion for the escapement, time-lapse for the turning cages.</p>
+      <div class="films">
+        <div class="film">
+          <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/g0NVVBj8qpg?rel=0" title="In slow motion" loading="lazy"
+            allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+          <h3>In slow motion</h3>
+          <p>The escapement and balance, slowed until each beat can be followed.</p>
+        </div>
+        <div class="film">
+          <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/mIvGvBAUjPk?rel=0" title="In time-lapse" loading="lazy"
+            allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+          <h3>In time-lapse</h3>
+          <p>Both axes of rotation at once: the inner cage spinning while the outer frame carries it around.</p>
+        </div>
+      </div>
+
+      <p style="margin-top:2rem;"><a href="bench-brass-tourbillon.html">&larr; Specimen I: The Brass Tourbillon</a> &middot; <a href="bench-spirograph.html">The Spirograph &rarr;</a></p>
+    </main>
+  </div>
+
+  <p class="page-foot">&copy; 2026 Marcus Alden Meredith &middot; <a href="entry.html">The Entry Hall</a> &middot; <a href="index.html">The Threshold</a></p>
+  <script src="house.js?v=5"></script>
+</body>
+</html>

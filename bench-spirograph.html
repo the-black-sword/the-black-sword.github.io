@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Spirograph — The Star Croft</title>
+  <meta name="description" content="An interactive Spirograph on the Maker's Bench: choose a ring, a wheel and a pen hole and watch the hypotrochoid draw itself, with the mathematics behind it.">
+  <meta property="og:title" content="The Spirograph — The Star Croft">
+  <meta property="og:image" content="https://marcusaldenmeredith.com/share.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body class="fade-in">
+<style>
+.films { display:flex; flex-wrap:wrap; gap:1.4rem; margin:1.2rem 0 0.6rem; }
+.film { flex:1 1 240px; max-width:320px; }
+.film .frame { position:relative; aspect-ratio:9/16; background:#000; border:1px solid rgba(201,162,74,0.3); }
+.film iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.film h3 { font-weight:500; color:var(--gold-bright); font-size:1.15rem; margin:0.6rem 0 0.1rem; }
+.film p { font-size:1rem; }
+.label { border:1px solid rgba(201,162,74,0.35); background:rgba(23,19,13,0.75); padding:1rem 1.2rem; margin:1rem 0 1.4rem; max-width:46rem; }
+.label dl { display:grid; grid-template-columns:max-content 1fr; gap:0.25rem 1.2rem; font-size:1rem; }
+.label dt { color:var(--gold); font-style:italic; }
+.machine { display:flex; flex-wrap:wrap; gap:1.5rem; align-items:flex-start; margin:1rem 0; }
+.machine canvas { width:min(100%,520px); aspect-ratio:1; background:#0b0a08; border:1px solid rgba(201,162,74,0.3); }
+.controls { flex:1 1 240px; display:flex; flex-direction:column; gap:0.9rem; }
+.controls label { display:block; font-size:1rem; color:var(--gold); }
+.controls label span.v { color:var(--cream); }
+.controls input[type=range] { display:block; width:100%; margin-top:0.2rem; accent-color:var(--gold); }
+.controls .readout { font-size:1.05rem; color:var(--cream); border-top:1px solid rgba(201,162,74,0.25); padding-top:0.6rem; }
+.controls .row { display:flex; flex-wrap:wrap; gap:0.5rem; }
+.controls .button-door { font-size:0.8rem; padding:0.45rem 0.9rem; }
+.eq { font-style:italic; font-size:1.15rem; color:var(--gold-bright); margin:0.6rem 0 1rem; line-height:1.9; }
+</style>
+  <div class="study">
+    <nav class="crumbs" aria-label="Where you are"><a href="entry.html">The Star Croft</a><span>&rsaquo;</span><a href="observatory.html">The Observatory</a><span>&rsaquo;</span><a href="makers-bench.html">The Maker&rsquo;s Bench</a><span>&rsaquo;</span>The Spirograph</nav>
+    <header>
+      <p class="moniker">The Maker&rsquo;s Bench &middot; The Geometer&rsquo;s Table</p>
+      <h1>The Spirograph</h1>
+      <p class="lead">A wheel rolling inside a ring, a pen in one of its holes, and a curve the Greeks would have recognised.</p>
+    </header>
+    <main>
+      <p>Choose the number of teeth on the ring and on the wheel, and which hole the pen sits in. Hole 1 is nearest the rim of the wheel; hole 18 is nearest its centre. The machine below does what your hand does with the real thing.</p>
+      <div class="machine">
+        <canvas id="spiro" width="520" height="520" role="img" aria-label="A Spirograph curve drawn in gold on black, redrawn whenever the settings change."></canvas>
+        <div class="controls">
+          <label>Ring: <span class="v" id="ringv"></span> teeth<input type="range" id="ring" min="60" max="150" value="96"></label>
+          <label>Wheel: <span class="v" id="wheelv"></span> teeth<input type="range" id="wheel" min="20" max="84" value="52"></label>
+          <label>Pen in hole <span class="v" id="holev"></span> of 18<input type="range" id="hole" min="1" max="18" value="7"></label>
+          <p class="readout" id="readout" aria-live="polite"></p>
+          <div class="row">
+            <button class="button-door" id="again" type="button">Draw it again</button>
+          </div>
+          <p class="note" style="margin:0;">From my notebook:</p>
+          <div class="row">
+            <button class="button-door" type="button" data-preset="96,52,7">96 &middot; 52 &middot; 7</button>
+            <button class="button-door" type="button" data-preset="96,31,1">96 &middot; 31 &middot; 1</button>
+            <button class="button-door" type="button" data-preset="105,40,12">105 &middot; 40 &middot; 12</button>
+          </div>
+        </div>
+      </div>
+
+      <h2>The mathematics</h2>
+      <p>The curve is a <em>hypotrochoid</em>: the path of a point carried by a circle rolling inside another circle. If the ring has radius <em>R</em>, the wheel radius <em>r</em>, and the pen sits a distance <em>d</em> from the wheel&rsquo;s centre, then as the wheel rolls through an angle <em>t</em> the pen is at</p>
+      <p class="eq">x = (R &minus; r) cos t + d cos(((R &minus; r) &frasl; r) t)<br>y = (R &minus; r) sin t &minus; d sin(((R &minus; r) &frasl; r) t)</p>
+      <p>The first term carries the wheel&rsquo;s centre around the ring; the second spins the pen around that centre. A circle riding on a circle: Ptolemy&rsquo;s deferent and epicycle, in plastic.</p>
+      <p>Because the teeth of ring and wheel must mesh, their sizes are proportional to their tooth counts, and that makes the pattern easy to predict. Divide both counts by their greatest common divisor. What is left of the ring&rsquo;s count is the number of lobes; what is left of the wheel&rsquo;s count is how many times the wheel travels round the ring before the pen returns to where it began. A 96-tooth ring and a 52-tooth wheel share a divisor of 4, so the figure has 24 lobes and closes after 13 trips round the ring. Choose two counts with no common divisor, and the wheel must go all the way round as many times as it has teeth.</p>
+      <p class="note">These drawings follow the method of my Jupyter notebook, <em>Spirograph_01</em>. The pen holes are taken as evenly spaced from rim to centre, an approximation of the real wheels.</p>
+
+      <p style="margin-top:2rem;"><a href="bench-dual-axis-tourbillon.html">&larr; Specimen II: The Dual-Axis Tourbillon</a> &middot; <a href="makers-bench.html">Return to the Maker&rsquo;s Bench</a></p>
+    </main>
+  </div>
+<script>
+(function(){
+  var cv=document.getElementById('spiro'), ctx=cv.getContext('2d');
+  var R=document.getElementById('ring'), W=document.getElementById('wheel'), H=document.getElementById('hole');
+  var out={ring:document.getElementById('ringv'),wheel:document.getElementById('wheelv'),hole:document.getElementById('holev')};
+  var rd=document.getElementById('readout'), HOLES=18, anim=null;
+  function gcd(a,b){while(b){var t=b;b=a%b;a=t;}return a;}
+  function size(){var s=Math.round(cv.getBoundingClientRect().width*(window.devicePixelRatio||1));if(s>0){cv.width=s;cv.height=s;}}
+  function draw(instant){
+    if(anim){cancelAnimationFrame(anim);anim=null;}
+    var NR=+R.value, Nr=+W.value, hole=+H.value;
+    if(Nr>=NR){Nr=NR-1;W.value=Nr;}
+    out.ring.textContent=NR; out.wheel.textContent=Nr; out.hole.textContent=hole;
+    var g=gcd(NR,Nr), turns=Nr/g, lobes=NR/g;
+    var d=Nr*(HOLES-hole+1)/(HOLES+1);   /* hole 1 near the rim, hole 18 near the centre */
+    rd.innerHTML=lobes+' lobes &middot; the wheel goes round the ring '+turns+(turns==1?' time':' times');
+    var steps=Math.max(2000,turns*400), T=2*Math.PI*turns, k=(NR-Nr)/Nr;
+    var S=cv.width, scale=S*0.47/((NR-Nr)+d);
+    ctx.fillStyle='#0b0a08'; ctx.fillRect(0,0,S,S);
+    ctx.strokeStyle='#e4c272'; ctx.lineWidth=Math.max(1,S/600); ctx.lineJoin='round';
+    var i=0, per=instant?steps:Math.ceil(steps/240);
+    function pt(t){return [S/2+scale*((NR-Nr)*Math.cos(t)+d*Math.cos(k*t)), S/2+scale*((NR-Nr)*Math.sin(t)-d*Math.sin(k*t))];}
+    var p=pt(0);
+    function step(){
+      ctx.beginPath(); ctx.moveTo(p[0],p[1]);
+      var end=Math.min(steps,i+per);
+      for(;i<end;i++){p=pt(T*(i+1)/steps); ctx.lineTo(p[0],p[1]);}
+      ctx.stroke();
+      if(i<steps) anim=requestAnimationFrame(step);
+    }
+    step();
+  }
+  [R,W,H].forEach(function(el){el.addEventListener('input',function(){draw(true);});});
+  document.getElementById('again').addEventListener('click',function(){draw(false);});
+  document.querySelectorAll('[data-preset]').forEach(function(b){b.addEventListener('click',function(){
+    var v=b.getAttribute('data-preset').split(',');R.value=v[0];W.value=v[1];H.value=v[2];draw(false);});});
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.addEventListener('resize',function(){size();draw(true);});
+  size(); draw(reduce);
+})();
+</script>
+
+  <p class="page-foot">&copy; 2026 Marcus Alden Meredith &middot; <a href="entry.html">The Entry Hall</a> &middot; <a href="index.html">The Threshold</a></p>
+  <script src="house.js?v=5"></script>
+</body>
+</html>
