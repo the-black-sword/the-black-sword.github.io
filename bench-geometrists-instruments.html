@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Geometrist&rsquo;s Instruments — The Star Croft</title>
+  <meta name="description" content="Golden section dividers and the Golden Section Finder on the Geometrist's Table of the Maker's Bench: instruments for the golden ratio, with its history from Euclid to Pacioli and Leonardo.">
+  <meta property="og:title" content="The Geometrist&rsquo;s Instruments — The Star Croft">
+  <meta property="og:image" content="https://marcusaldenmeredith.com/share.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body class="fade-in">
+<style>
+.films { display:flex; flex-wrap:wrap; gap:1.4rem; margin:1.2rem 0 0.6rem; }
+.film { flex:1 1 240px; max-width:320px; }
+.film .frame { position:relative; aspect-ratio:9/16; background:#000; border:1px solid rgba(201,162,74,0.3); }
+.film iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.film h3 { font-weight:500; color:var(--gold-bright); font-size:1.15rem; margin:0.6rem 0 0.1rem; }
+.film p { font-size:1rem; }
+.label { border:1px solid rgba(201,162,74,0.35); background:rgba(23,19,13,0.75); padding:1rem 1.2rem; margin:1rem 0 1.4rem; max-width:46rem; }
+.label dl { display:grid; grid-template-columns:max-content 1fr; gap:0.25rem 1.2rem; font-size:1rem; }
+.label dt { color:var(--gold); font-style:italic; }
+.machine { display:flex; flex-wrap:wrap; gap:1.5rem; align-items:flex-start; margin:1rem 0; }
+.machine canvas { width:min(100%,520px); aspect-ratio:1; background:#0b0a08; border:1px solid rgba(201,162,74,0.3); }
+.controls { flex:1 1 240px; display:flex; flex-direction:column; gap:0.9rem; }
+.controls label { display:block; font-size:1rem; color:var(--gold); }
+.controls label span.v { color:var(--cream); }
+.controls input[type=range] { display:block; width:100%; margin-top:0.2rem; accent-color:var(--gold); }
+.controls .readout { font-size:1.05rem; color:var(--cream); border-top:1px solid rgba(201,162,74,0.25); padding-top:0.6rem; }
+.controls .row { display:flex; flex-wrap:wrap; gap:0.5rem; }
+.controls .button-door { font-size:0.8rem; padding:0.45rem 0.9rem; }
+.eq { font-style:italic; font-size:1.15rem; color:var(--gold-bright); margin:0.6rem 0 1rem; line-height:1.9; }
+</style>
+<style>
+.specimen { display:flex; flex-wrap:wrap; gap:1.5rem; align-items:flex-start; margin:1.2rem 0 0.5rem; }
+.specimen figure { flex:1 1 280px; max-width:420px; }
+.specimen figure img { width:100%; display:block; border:1px solid rgba(201,162,74,0.3); }
+.specimen .label { flex:1 1 300px; margin:0; }
+figcaption { font-size:0.95rem; font-style:italic; color:var(--gold-dim); margin-top:0.4rem; }
+.drawings { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:1rem; margin:1rem 0; }
+.drawings img { width:100%; display:block; border:1px solid rgba(201,162,74,0.3); }
+.controls select { font-family:var(--serif); font-size:1rem; background:#17130d; color:var(--cream); border:1px solid rgba(201,162,74,0.4); padding:0.2rem 0.4rem; margin-top:0.2rem; }
+table.fib { border-collapse:collapse; font-size:1rem; margin:0.6rem 0 1rem; }
+table.fib td, table.fib th { border-bottom:1px solid rgba(201,162,74,0.2); padding:0.25rem 0.9rem; text-align:right; }
+table.fib th { color:var(--gold); font-weight:400; font-style:italic; }
+</style>
+  <div class="study">
+    <nav class="crumbs" aria-label="Where you are"><a href="entry.html">The Star Croft</a><span>&rsaquo;</span><a href="observatory.html">The Observatory</a><span>&rsaquo;</span><a href="makers-bench.html">The Maker&rsquo;s Bench</a><span>&rsaquo;</span>The Geometrist&rsquo;s Instruments</nav>
+    <header>
+      <p class="moniker">The Maker&rsquo;s Bench &middot; The Geometrist&rsquo;s Table</p>
+      <h1>The Geometrist&rsquo;s Instruments</h1>
+      <p class="lead">Two small tools for one old proportion: the golden section.</p>
+    </header>
+    <main>
+      <p>My friends call me a geometrist. It is a rare word, but an honest one: <em>geometry</em> is Greek for &ldquo;earth-measuring,&rdquo; and a geometrist is one who measures the world. These are two of the instruments I measure it with.</p>
+
+      <h2>The golden section</h2>
+      <p>Divide a line into two parts so that the whole is to the longer part as the longer part is to the shorter. There is only one way to do it, and the ratio that results is</p>
+      <p class="eq">&phi; = (1 + &radic;5) &frasl; 2 = 1.6180339&hellip;</p>
+      <p>Euclid gave the construction around 300&nbsp;BC in the <em>Elements</em>, calling it division in &ldquo;extreme and mean ratio.&rdquo; In 1509 the Franciscan mathematician Luca Pacioli published <em>De divina proportione</em> in Venice, with drawings of the regular solids by his friend Leonardo da Vinci, and the &ldquo;divine proportion&rdquo; became a Renaissance preoccupation. The name we use most, the <em>golden section</em>, is a nineteenth-century German coinage.</p>
+      <p>&phi; has strange habits. Square it and you simply add one: &phi;&sup2; = &phi; + 1. Take its reciprocal and you subtract one: 1&frasl;&phi; = &phi; &minus; 1. And it hides in the Fibonacci numbers, where each term is the sum of the two before it, and the ratio of neighbours closes in on &phi;:</p>
+      <table class="fib"><tr><th>terms</th><td>5 &frasl; 3</td><td>8 &frasl; 5</td><td>13 &frasl; 8</td><td>21 &frasl; 13</td><td>34 &frasl; 21</td><td>55 &frasl; 34</td></tr>
+        <tr><th>ratio</th><td>1.667</td><td>1.600</td><td>1.625</td><td>1.615</td><td>1.619</td><td>1.6176</td></tr></table>
+      <p>Cut a square from a golden rectangle and what remains is another golden rectangle, smaller and turned a quarter-turn. Repeat it forever, draw a quarter-circle through each square, and a spiral appears:</p>
+      <svg viewBox="-2 -2 424 264" role="img" aria-label="A golden rectangle divided again and again into a square and a smaller golden rectangle, with a spiral of quarter-circles drawn through the squares." style="width:100%;max-width:520px;display:block;margin:1rem 0;"><rect x="0" y="0" width="420" height="259.57" fill="none" stroke="#c9a24a" stroke-width="1.2"/><rect x="0.00" y="0.00" width="259.57" height="259.57" fill="none" stroke="#8a6f33" stroke-width="0.8"/><rect x="259.57" y="0.00" width="160.43" height="160.43" fill="none" stroke="#8a6f33" stroke-width="0.8"/><rect x="320.85" y="160.43" width="99.15" height="99.15" fill="none" stroke="#8a6f33" stroke-width="0.8"/><rect x="259.57" y="198.30" width="61.28" height="61.28" fill="none" stroke="#8a6f33" stroke-width="0.8"/><rect x="259.57" y="160.43" width="37.87" height="37.87" fill="none" stroke="#8a6f33" stroke-width="0.8"/><rect x="297.45" y="160.43" width="23.41" height="23.41" fill="none" stroke="#8a6f33" stroke-width="0.8"/><rect x="306.39" y="183.83" width="14.47" height="14.47" fill="none" stroke="#8a6f33" stroke-width="0.8"/><rect x="297.45" y="189.36" width="8.94" height="8.94" fill="none" stroke="#8a6f33" stroke-width="0.8"/><rect x="297.45" y="183.83" width="5.53" height="5.53" fill="none" stroke="#8a6f33" stroke-width="0.8"/><path d="M0.00,259.57 A259.57,259.57 0 0 1 259.57,0.00 M259.57,0.00 A160.43,160.43 0 0 1 420.00,160.43 M420.00,160.43 A99.15,99.15 0 0 1 320.85,259.57 M320.85,259.57 A61.28,61.28 0 0 1 259.57,198.30 M259.57,198.30 A37.87,37.87 0 0 1 297.45,160.43 M297.45,160.43 A23.41,23.41 0 0 1 320.85,183.83 M320.85,183.83 A14.47,14.47 0 0 1 306.39,198.30 M306.39,198.30 A8.94,8.94 0 0 1 297.45,189.36 M297.45,189.36 A5.53,5.53 0 0 1 302.97,183.83" fill="none" stroke="#e4c272" stroke-width="1.6"/></svg>
+      <p class="note">A word of geometrist&rsquo;s caution: &phi; is real and remarkable, but many claims made for it are not. The Parthenon, the Great Pyramid and the human face have all been &ldquo;found&rdquo; to obey it by measurers who chose their measurements generously. The instruments below are best used to test such claims, not to make them.</p>
+
+      <h2>Golden Section Dividers</h2>
+      <div class="specimen">
+        <figure><img src="bench-golden-dividers.webp" alt="A pair of stainless-steel golden section dividers with brass rivets, lying in an open fitted case lined with black foam." loading="lazy"><figcaption>In their fitted case.</figcaption></figure>
+        <div class="label"><dl>
+          <dt>Object</dt><dd>A pair of golden section dividers, also sold as golden mean calipers</dd>
+          <dt>Maker</dt><dd>Kamillee</dd>
+          <dt>Material</dt><dd>Stainless steel, brass rivets</dd>
+          <dt>Span</dt><dd>About 1 to 12 inches (2.5 to 30.5&nbsp;cm)</dd>
+        </dl></div>
+      </div>
+      <p>Open the two outer points across anything at all, the width of a window, the length of a leaf, and the third point between them falls exactly at the golden section. However wide you open them, the gap on one side of the middle point stays 1.618 times the gap on the other.</p>
+      <p>The trick is a linkage. The middle leg is pinned to both outer legs at points chosen so that the triangles the legs form always keep the same shape as they open and close. Similar triangles keep their proportions, and so the instrument holds &phi; at every setting. It is a small machine for a ratio, the way a Spirograph is a small machine for a curve.</p>
+      <p>Proportional dividers of one kind or another have been on artists&rsquo; and engravers&rsquo; benches since the Renaissance. Golden ones like these are sold today mostly to make-up and tattoo artists and designers, which says something about where the eye still goes looking for the proportion.</p>
+
+      <h2>The Golden Section Finder</h2>
+      <div class="specimen">
+        <figure><img src="bench-golden-finder.webp" alt="A clear acrylic card engraved with a golden rectangle divided into a spiral of squares, standing on small wooden feet against black velvet." loading="lazy"><figcaption>The Finder, engraved with its spiral of squares.</figcaption></figure>
+        <div class="label"><dl>
+          <dt>Object</dt><dd>Golden Section Finder</dd>
+          <dt>Designers</dt><dd>Parsons &amp; Charlesworth (Tim Parsons and Jessica Charlesworth)</dd>
+          <dt>Made for</dt><dd>Areaware, Brooklyn, New York</dd>
+          <dt>Material</dt><dd>Clear acrylic</dd>
+        </dl></div>
+      </div>
+      <p>A clear card the size of a playing card, engraved with a golden rectangle and its nested squares. Hold it at arm&rsquo;s length, close one eye, and move it until a view sits inside the frame: the engraved lines show where the golden divisions of that view fall. Its box gives the instructions, fittingly, in the form of a haiku.</p>
+      <p>It is a viewfinder for composition, in the tradition of the framing devices painters have used since Alberti and D&uuml;rer looked at the world through gridded windows. Point it at a building, a tree, a photograph, a face, and decide for yourself whether the proportion is there.</p>
+
+      <p style="margin-top:2rem;"><a href="makers-bench.html">&larr; Return to the Maker&rsquo;s Bench</a> &middot; <a href="bench-spirograph.html">The Spirograph &rarr;</a></p>
+    </main>
+  </div>
+
+  <p class="page-foot">&copy; 2026 Marcus Alden Meredith &middot; <a href="entry.html">The Entry Hall</a> &middot; <a href="index.html">The Threshold</a></p>
+  <script src="house.js?v=5"></script>
+</body>
+</html>

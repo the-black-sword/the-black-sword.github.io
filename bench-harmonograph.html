@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Harmonograph — The Star Croft</title>
+  <meta name="description" content="The Water Bottle Harmonograph on the Geometrist's Table: a two-pendulum harmonograph, its drawings at 1:1, 4:5 and 2:3, and an interactive simulator.">
+  <meta property="og:title" content="The Harmonograph — The Star Croft">
+  <meta property="og:image" content="https://marcusaldenmeredith.com/share.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body class="fade-in">
+<style>
+.films { display:flex; flex-wrap:wrap; gap:1.4rem; margin:1.2rem 0 0.6rem; }
+.film { flex:1 1 240px; max-width:320px; }
+.film .frame { position:relative; aspect-ratio:9/16; background:#000; border:1px solid rgba(201,162,74,0.3); }
+.film iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.film h3 { font-weight:500; color:var(--gold-bright); font-size:1.15rem; margin:0.6rem 0 0.1rem; }
+.film p { font-size:1rem; }
+.label { border:1px solid rgba(201,162,74,0.35); background:rgba(23,19,13,0.75); padding:1rem 1.2rem; margin:1rem 0 1.4rem; max-width:46rem; }
+.label dl { display:grid; grid-template-columns:max-content 1fr; gap:0.25rem 1.2rem; font-size:1rem; }
+.label dt { color:var(--gold); font-style:italic; }
+.machine { display:flex; flex-wrap:wrap; gap:1.5rem; align-items:flex-start; margin:1rem 0; }
+.machine canvas { width:min(100%,520px); aspect-ratio:1; background:#0b0a08; border:1px solid rgba(201,162,74,0.3); }
+.controls { flex:1 1 240px; display:flex; flex-direction:column; gap:0.9rem; }
+.controls label { display:block; font-size:1rem; color:var(--gold); }
+.controls label span.v { color:var(--cream); }
+.controls input[type=range] { display:block; width:100%; margin-top:0.2rem; accent-color:var(--gold); }
+.controls .readout { font-size:1.05rem; color:var(--cream); border-top:1px solid rgba(201,162,74,0.25); padding-top:0.6rem; }
+.controls .row { display:flex; flex-wrap:wrap; gap:0.5rem; }
+.controls .button-door { font-size:0.8rem; padding:0.45rem 0.9rem; }
+.eq { font-style:italic; font-size:1.15rem; color:var(--gold-bright); margin:0.6rem 0 1rem; line-height:1.9; }
+</style>
+<style>
+.specimen { display:flex; flex-wrap:wrap; gap:1.5rem; align-items:flex-start; margin:1.2rem 0 0.5rem; }
+.specimen figure { flex:1 1 280px; max-width:420px; }
+.specimen figure img { width:100%; display:block; border:1px solid rgba(201,162,74,0.3); }
+.specimen .label { flex:1 1 300px; margin:0; }
+figcaption { font-size:0.95rem; font-style:italic; color:var(--gold-dim); margin-top:0.4rem; }
+.drawings { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:1rem; margin:1rem 0; }
+.drawings img { width:100%; display:block; border:1px solid rgba(201,162,74,0.3); }
+.controls select { font-family:var(--serif); font-size:1rem; background:#17130d; color:var(--cream); border:1px solid rgba(201,162,74,0.4); padding:0.2rem 0.4rem; margin-top:0.2rem; }
+table.fib { border-collapse:collapse; font-size:1rem; margin:0.6rem 0 1rem; }
+table.fib td, table.fib th { border-bottom:1px solid rgba(201,162,74,0.2); padding:0.25rem 0.9rem; text-align:right; }
+table.fib th { color:var(--gold); font-weight:400; font-style:italic; }
+</style>
+  <div class="study">
+    <nav class="crumbs" aria-label="Where you are"><a href="entry.html">The Star Croft</a><span>&rsaquo;</span><a href="observatory.html">The Observatory</a><span>&rsaquo;</span><a href="makers-bench.html">The Maker&rsquo;s Bench</a><span>&rsaquo;</span>The Harmonograph</nav>
+    <header>
+      <p class="moniker">The Maker&rsquo;s Bench &middot; The Geometrist&rsquo;s Table</p>
+      <h1>The Harmonograph</h1>
+      <p class="lead">Two pendulums, a pen, and a sheet of paper: a machine that draws the shape of a chord.</p>
+    </header>
+    <main>
+      <div class="specimen">
+        <figure><img src="bench-harmonograph.webp" alt="A harmonograph clamped to the edge of a cork-topped table: two pendulum rods hang to the floor, each weighted with three water bottles; one carries a round wooden drawing table, and a long rod links the other to a pen held above the paper." loading="lazy"><figcaption>The Water Bottle Harmonograph at its first commissioning.</figcaption></figure>
+        <div class="label"><dl>
+          <dt>Object</dt><dd>The Travel Harmonograph, a two-pendulum harmonograph</dd>
+          <dt>Designer</dt><dd>Stephan P&ouml;hnlein, Austria, &ldquo;based on an idea by Hugh Blackburn&rdquo;</dd>
+          <dt>Weights</dt><dd>Three water bottles on each pendulum</dd>
+          <dt>Pendulum length</dt><dd>About 27&nbsp;in (69&nbsp;cm), pivot to the bottles&rsquo; centre, for a 1:1 drawing</dd>
+          <dt>Known here as</dt><dd>The Water Bottle Harmonograph</dd>
+        </dl></div>
+      </div>
+
+      <h2>How it works</h2>
+      <p>Two pendulums hang from the edge of a table. One carries a small round drawing table with the paper; it is mounted so that it can swing in any direction, round as well as back and forth. The other drives a long arm that holds the pen just above the paper. Set both swinging, lower the pen, and the line on the paper is the difference between the two motions.</p>
+      <p>Pendulums lose a little energy to friction with every swing, so the figure spirals slowly inward as it is drawn, each pass a little smaller than the last. That fading is what gives harmonograph drawings their depth: hundreds of nearly identical curves, laid one inside another.</p>
+      <figure style="max-width:420px;margin:1rem 0;"><img src="bench-harmonograph-table.webp" alt="Looking down on the round wooden drawing table, with a blue fineliner pen held upright in a clamp at the end of the pen arm." loading="lazy" style="width:100%;border:1px solid rgba(201,162,74,0.3);"><figcaption>The drawing table and the pen clamp.</figcaption></figure>
+
+      <h2>Ratios and lengths</h2>
+      <p>The character of a drawing is set by the ratio of the two pendulums&rsquo; frequencies: 1:1 gives a single sweeping band, 2:3 a many-petalled star, 4:5 a pair of interlocking rosettes. These are the same simple ratios that make musical intervals, the unison, the fifth and the major third, which is where the instrument gets its name.</p>
+      <p>A pendulum&rsquo;s frequency depends on its length: halve the frequency and the pendulum must be four times as long. So to draw a 2:3 figure, the two pendulums must stand not at 3:2 in length but at 9:4. With the slower pendulum at 27 inches, the faster must be about 12. Sliding the bottles up or down a rod tunes it, much as a finger tunes a string.</p>
+      <p>And the ratio is never perfectly exact. A slight mistuning makes the figure turn slowly as it is drawn, so that each loop lands a little to one side of the last. That slow turning is what turns a 2:3 star into a flower.</p>
+
+      <h2>From the drawing table</h2>
+      <p class="note">The first drawings, labelled pen arm : paper arm.</p>
+      <div class="drawings">
+        <figure><img src="bench-harmono-1-1.webp" alt="A harmonograph drawing in blue ink: a long diagonal band of fine parallel loops, labelled Ratio 1:1." loading="lazy"><figcaption>1 : 1</figcaption></figure>
+        <figure><img src="bench-harmono-4-5.webp" alt="A harmonograph drawing in blue ink: two overlapping rosettes of fine loops, labelled Ratio 4:5." loading="lazy"><figcaption>4 : 5</figcaption></figure>
+        <figure><img src="bench-harmono-2-3.webp" alt="A harmonograph drawing in blue ink: a many-petalled star of long loops, labelled Ratio 2:3." loading="lazy"><figcaption>2 : 3</figcaption></figure>
+      </div>
+
+      <h2>A harmonograph to play with</h2>
+      <p>The simulator below follows the same mathematics: each pendulum is a swing that fades with time, and the line drawn is the pen&rsquo;s swing minus the paper&rsquo;s. Choose a ratio, mistune it a little, and watch.</p>
+      <div class="machine">
+        <canvas id="harm" width="520" height="520" role="img" aria-label="A simulated harmonograph drawing in gold on black, redrawn whenever the settings change."></canvas>
+        <div class="controls">
+          <label>Pen pendulum frequency <select id="hp"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option></select></label>
+          <label>Paper pendulum frequency <select id="hq"><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option></select></label>
+          <label>Mistuning: <span class="v" id="hdetv"></span><input type="range" id="hdet" min="-20" max="20" value="6"></label>
+          <label>Length of the drawing: <span class="v" id="hdampv"></span><input type="range" id="hdamp" min="15" max="150" value="60"></label>
+          <label>Starting offset: <span class="v" id="hphasev"></span><input type="range" id="hphase" min="0" max="180" value="90"></label>
+          <label>The paper swings <select id="hswing"><option value="line">back and forth</option><option value="ellipse">in an ellipse</option><option value="circle" selected>in a circle</option></select></label>
+          <p class="readout" id="hread" aria-live="polite"></p>
+          <div class="row"><button class="button-door" id="hagain" type="button">Draw it again</button></div>
+          <p class="note" style="margin:0;">After my drawings:</p>
+          <div class="row">
+            <button class="button-door" type="button" data-hpreset="1,1,5,60,line,5">1 : 1</button>
+            <button class="button-door" type="button" data-hpreset="4,5,3,40,circle,20">4 : 5</button>
+            <button class="button-door" type="button" data-hpreset="2,3,6,60,circle,90">2 : 3</button>
+          </div>
+        </div>
+      </div>
+      <p class="note">A simplified model: real pendulums are not perfectly matched, and the pen&rsquo;s own drag on the paper adds a little damping of its own. The simulator&rsquo;s figures are cousins of the real drawings rather than copies.</p>
+
+      <h2>A little history</h2>
+      <p>The Glasgow mathematician Hugh Blackburn described the two-pendulum idea around 1844, and the &ldquo;Blackburn pendulum&rdquo; is still its name in physics. In 1857 Jules Lissajous, in Paris, drew the same family of curves with beams of light reflected from mirrors on vibrating tuning forks, and they have carried his name ever since. By the later nineteenth century the harmonograph had become a favourite of Victorian drawing rooms and lecture halls: science you could hang on the wall.</p>
+
+      <h2>On film</h2>
+      <p class="note">A slow-motion film of the pen at work is in preparation.</p>
+
+      <p style="margin-top:2rem;"><a href="bench-spirograph.html">&larr; The Spirograph</a> &middot; <a href="makers-bench.html">Return to the Maker&rsquo;s Bench</a></p>
+    </main>
+  </div>
+<script>
+(function(){
+  var cv=document.getElementById('harm'), ctx=cv.getContext('2d');
+  var P=document.getElementById('hp'), Q=document.getElementById('hq'), D=document.getElementById('hdet'),
+      K=document.getElementById('hdamp'), S=document.getElementById('hswing'), F=document.getElementById('hphase');
+  var rd=document.getElementById('hread'), anim=null;
+  function size(){var s=Math.round(cv.getBoundingClientRect().width*(window.devicePixelRatio||1));if(s>0){cv.width=s;cv.height=s;}}
+  function draw(instant){
+    if(anim){cancelAnimationFrame(anim);anim=null;}
+    var p=+P.value, q=+Q.value, det=+D.value/1000, cyc=+K.value, swing=S.value, ph=+F.value*Math.PI/180;
+    document.getElementById('hdetv').textContent=(det*100).toFixed(1)+'%';
+    document.getElementById('hdampv').textContent=cyc+' swings';
+    document.getElementById('hphasev').textContent=F.value+'°';
+    var fs=Math.min(p,q), ff=Math.max(p,q), Ls=27, Lf=27*(fs/ff)*(fs/ff);
+    rd.innerHTML='Frequencies '+p+' : '+q+' (pen : paper) &middot; lengths '+(q*q)+' : '+(p*p)+
+      (p==q?'':'<br>If the slower pendulum is 27 in long, the faster must be about '+Lf.toFixed(1)+' in.');
+    var e = swing=='line'?0 : swing=='ellipse'?0.55 : 1;
+    var w=2*Math.PI, fp=p, fq=q*(1+det), a=Math.PI/3;
+    var T=cyc/Math.min(fp,fq), damp=Math.log(4)/T, dt=1/(Math.max(fp,fq)*110), N=Math.min(90000,Math.ceil(T/dt)); dt=T/N;
+    var Sz=cv.width, sc=Sz*0.22;
+    ctx.fillStyle='#0b0a08'; ctx.fillRect(0,0,Sz,Sz);
+    ctx.strokeStyle='rgba(228,194,114,0.8)'; ctx.lineWidth=Math.max(0.6,Sz/1000); ctx.lineJoin='round';
+    function pt(t){var g=Math.exp(-damp*t), s1=Math.sin(w*fp*t), x=s1*Math.cos(a)-Math.sin(w*fq*t+ph), y=s1*Math.sin(a)-e*Math.sin(w*fq*t+ph+Math.PI/2);
+      return [Sz/2+sc*g*x, Sz/2-sc*g*y];}
+    var i=0, per=instant?N:Math.ceil(N/360), pnt=pt(0);
+    function step(){ctx.beginPath();ctx.moveTo(pnt[0],pnt[1]);var end=Math.min(N,i+per);
+      for(;i<end;i++){pnt=pt((i+1)*dt);ctx.lineTo(pnt[0],pnt[1]);} ctx.stroke(); if(i<N) anim=requestAnimationFrame(step);}
+    step();
+  }
+  [P,Q,D,K,S,F].forEach(function(el){el.addEventListener('input',function(){draw(true);});});
+  document.getElementById('hagain').addEventListener('click',function(){draw(false);});
+  document.querySelectorAll('[data-hpreset]').forEach(function(b){b.addEventListener('click',function(){
+    var v=b.getAttribute('data-hpreset').split(',');P.value=v[0];Q.value=v[1];D.value=v[2];K.value=v[3];S.value=v[4];F.value=v[5];draw(false);});});
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.addEventListener('resize',function(){size();draw(true);});
+  size(); draw(reduce);
+})();
+</script>
+
+  <p class="page-foot">&copy; 2026 Marcus Alden Meredith &middot; <a href="entry.html">The Entry Hall</a> &middot; <a href="index.html">The Threshold</a></p>
+  <script src="house.js?v=5"></script>
+</body>
+</html>
