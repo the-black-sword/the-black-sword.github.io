@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Weather Cabinet — The Star Croft</title>
+  <meta name="description" content="The Weather Cabinet of The Star Croft's Maker's Bench: a Galileo thermometer and the Florentine origins of weather measurement, with a live model fed by the BlackSword weather station.">
+  <meta property="og:title" content="The Weather Cabinet — The Star Croft">
+  <meta property="og:image" content="https://marcusaldenmeredith.com/share.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body class="fade-in">
+<style>
+.label { border:1px solid rgba(201,162,74,0.35); background:rgba(23,19,13,0.75); padding:1rem 1.2rem; margin:0; max-width:46rem; }
+.label dl { display:grid; grid-template-columns:max-content 1fr; gap:0.25rem 1.2rem; font-size:1rem; }
+.label dt { color:var(--gold); font-style:italic; }
+.specimen { display:flex; flex-wrap:wrap; gap:1.5rem; align-items:flex-start; margin:1.2rem 0 0.5rem; }
+.specimen figure { flex:0 1 300px; }
+.specimen figure img { width:100%; display:block; border:1px solid rgba(201,162,74,0.3); }
+.specimen .label { flex:1 1 300px; }
+figcaption { font-size:0.95rem; font-style:italic; color:var(--gold-dim); margin-top:0.4rem; }
+.pair { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:1rem; margin:1rem 0; max-width:46rem; }
+.pair img { width:100%; display:block; border:1px solid rgba(201,162,74,0.3); }
+.live { display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:1rem 0; }
+.live svg { flex:0 0 auto; width:150px; height:auto; }
+.live .readout { flex:1 1 260px; font-size:1.05rem; }
+.live .big { font-size:2rem; color:var(--gold-bright); line-height:1.1; }
+.eq { font-style:italic; font-size:1.15rem; color:var(--gold-bright); margin:0.6rem 0 1rem; }
+</style>
+  <div class="study">
+    <nav class="crumbs" aria-label="Where you are"><a href="entry.html">The Star Croft</a><span>&rsaquo;</span><a href="observatory.html">The Observatory</a><span>&rsaquo;</span><a href="makers-bench.html">The Maker&rsquo;s Bench</a><span>&rsaquo;</span>The Weather Cabinet</nav>
+    <header>
+      <p class="moniker">The Maker&rsquo;s Bench &middot; The Weather Cabinet</p>
+      <h1>The Weather Cabinet</h1>
+      <p class="lead">Weather became something you could measure in seventeenth-century Florence. These are its instruments, and their descendants.</p>
+    </header>
+    <main>
+      <p>In the 1640s and 1650s a handful of Florentines, pupils and admirers of Galileo, did something new with the weather: they put numbers on it. Evangelista Torricelli weighed the air with a tube of mercury. The academicians of the Accademia del Cimento sealed spirit of wine in glass and read the heat of a room from it. Within a few decades thermometers and barometers had spread across Europe, and the weather diary, the forecast and in the end my own weather station all follow from them.</p>
+      <p>This cabinet keeps a few of those instruments, or their modern copies, beside <a href="conditions.html">the live readings of the BlackSword station</a>: four centuries of weather-measuring on one shelf.</p>
+
+      <h2 id="galileo">The Galileo Thermometer</h2>
+      <div class="specimen">
+        <figure><img src="cabinet-galileo.webp" alt="A tall glass Galileo thermometer on an amber glass base: five coloured glass bulbs with brass tags float at the top of the clear liquid, and five rest at the bottom." loading="lazy"><figcaption>Five bulbs floating, five sunk.</figcaption></figure>
+        <div class="label"><dl>
+          <dt>Object</dt><dd>Galileo thermometer</dd>
+          <dt>Maker</dt><dd>Unknown</dd>
+          <dt>Height</dt><dd>54&nbsp;cm</dd>
+          <dt>Range</dt><dd>64&deg;F to 82&deg;F, in ten bulbs of 2&deg; each</dd>
+          <dt>Materials</dt><dd>Hand-blown glass, coloured liquid, brass tags, amber glass base</dd>
+        </dl></div>
+      </div>
+
+      <h3 style="font-weight:400;color:var(--gold);font-size:1.3rem;margin-top:1.6rem;">How it works</h3>
+      <p>A tall sealed tube holds a clear liquid and a set of small glass bulbs, each partly filled with coloured liquid and hung with a stamped brass tag. The tags are not decoration. Each one is a tiny weight, trimmed so that every bulb has a slightly different density, and the number stamped on it is the temperature at which that bulb is exactly as dense as the liquid around it.</p>
+      <p>As the room warms, the clear liquid expands and becomes a little less dense. One by one, the heavier bulbs can no longer float in it and sink to the bottom. As the room cools, the liquid contracts, grows denser, and lifts them again. Archimedes&rsquo; principle does all the work: a body floats when it weighs less than the liquid it displaces.</p>
+      <p class="eq">To read it: find the lowest bulb still floating in the upper group. Its tag is the temperature, to within its 2&deg; step.</p>
+      <div class="pair">
+        <figure><img src="cabinet-galileo-top.webp" alt="Close-up of the top of the Galileo thermometer: red, blue, green, orange and dark blue bulbs floating together beneath the bell-shaped glass top." loading="lazy"><figcaption>The floating group, the warmer-rated bulbs.</figcaption></figure>
+        <figure><img src="cabinet-galileo-base.webp" alt="Close-up of the base of the Galileo thermometer: blue, green, dark and red bulbs resting together above the amber glass foot, one tag stamped 72 degrees." loading="lazy"><figcaption>The sunk group; the tag reads 72&deg;.</figcaption></figure>
+      </div>
+
+      <h3 style="font-weight:400;color:var(--gold);font-size:1.3rem;margin-top:1.6rem;">The thermometer, right now</h3>
+      <div class="live">
+        <svg id="galsvg" viewBox="0 0 110 420" role="img" aria-label="A model Galileo thermometer: glass bulbs float at the top of the tube or rest at the bottom, according to the temperature.">
+  <path d="M38,22 Q60,-6 82,22 L82,396 Q60,408 38,396 Z" fill="rgba(239,230,210,0.04)" stroke="rgba(239,230,210,0.45)" stroke-width="1.2"/>
+  <ellipse cx="60" cy="404" rx="34" ry="9" fill="rgba(201,162,74,0.35)" stroke="#c9a24a" stroke-width="1"/>
+</svg>
+        <p class="readout" id="galread" aria-live="polite"></p>
+      </div>
+      <p class="note" id="galnote">The model above shows an example until the station&rsquo;s reading arrives.</p>
+
+      <h3 style="font-weight:400;color:var(--gold);font-size:1.3rem;margin-top:1.6rem;">Not quite Galileo&rsquo;s</h3>
+      <p>The name is a tribute rather than a fact. Galileo did make one of the first instruments to show heat, the <em>thermoscope</em>, around 1593: a glass bulb of air above a column of water that rose and fell as the air warmed and cooled. But it had no scale, and because it was open to the air it responded to the weight of the atmosphere as well as to heat. Galileo also understood the principle this instrument relies on, that the density of a liquid changes with its temperature.</p>
+      <p>The floating-bulb thermometer itself comes from the <strong>Accademia del Cimento</strong>, the &ldquo;Academy of Experiment,&rdquo; founded in Florence in 1657 under the patronage of the Grand Duke Ferdinando II de&rsquo; Medici and his brother, Prince Leopoldo. Its members were Galileo&rsquo;s intellectual heirs, and their motto was <em>Provando e riprovando</em>: by trying, and trying again. Among the thermometers made for them by Florentine glassblowers was one of small glass balls in spirit of wine that sank, one after another, as the liquid warmed: the ancestor of this one. The academy published its work in the <em>Saggi di naturali esperienze</em> of 1667, and many of its instruments survive in the Museo Galileo in Florence.</p>
+      <p>The academy lasted only ten years, but its sealed spirit thermometers were carried across Europe. Even before it was founded, in 1654, the Grand Duke had set up one of the first networks of weather observers: Florentine instruments read at set hours in several Italian cities and beyond, the distant ancestor of every weather network since.</p>
+
+      <h2>Wanted for the cabinet</h2>
+      <p class="note">Instruments being sought.</p>
+      <ul class="links">
+        <li>A mercury barometer<span>A stick or Fortin barometer, in the line of Torricelli&rsquo;s experiment of 1643, when he filled a glass tube with mercury, upended it in a dish, and found the column always settled about 30 inches high, held up by the weight of the air. The search goes on, through the antique shops of Sacramento, Rancho Cordova and Folsom.</span></li>
+        <li>A Goethe barometer<span>The water-filled &ldquo;weather glass,&rdquo; known in the Low Countries as the <em>donderglas</em>, or thunder glass. When the air pressure falls, water climbs its spout. Goethe, a keen student of the weather, made it famous, and his name has stayed with it.</span></li>
+      </ul>
+
+      <p style="margin-top:2rem;"><a href="makers-bench.html">&larr; Return to the Maker&rsquo;s Bench</a> &middot; <a href="conditions.html">Tonight&rsquo;s Conditions &rarr;</a></p>
+    </main>
+  </div>
+<script>
+(function(){
+  var STATION="https://blacksword-weather.blkswrd.workers.dev/";
+  var RATINGS=[64,66,68,70,72,74,76,78,80,82];
+  var COLS=["#b23a3a","#2f5fb3","#2f7d6a","#d9673a","#2a2a6e","#b23a3a","#3a8fc9","#6aa84f","#2f7d6a","#b23a3a"];
+  var svg=document.getElementById('galsvg'), out=document.getElementById('galread'), note=document.getElementById('galnote');
+  var NS="http://www.w3.org/2000/svg";
+  function el(n,a){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);return e;}
+  function draw(T){
+    while(svg.lastChild && svg.lastChild.getAttribute && svg.lastChild.getAttribute('data-b')) svg.removeChild(svg.lastChild);
+    var floatB=RATINGS.filter(function(r){return r>T;}).sort(function(a,b){return b-a;});   /* lightest at the very top */
+    var sunkB=RATINGS.filter(function(r){return r<=T;}).sort(function(a,b){return a-b;});    /* heaviest at the very bottom */
+    function bulb(r,y){var g=el('g',{'data-b':1}); var c=COLS[RATINGS.indexOf(r)];
+      g.appendChild(el('circle',{cx:60,cy:y,r:13,fill:'rgba(239,230,210,0.08)',stroke:'rgba(239,230,210,0.5)','stroke-width':1}));
+      g.appendChild(el('path',{d:'M47,'+y+' a13,13 0 0 0 26,0 z',fill:c,opacity:0.9}));
+      g.appendChild(el('line',{x1:60,y1:y+13,x2:60,y2:y+19,stroke:'#c9a24a','stroke-width':1}));
+      var t=el('text',{x:86,y:y+4,fill:'#c9a24a','font-size':11,'font-family':'Georgia,serif'}); t.textContent=r+'°'; g.appendChild(t);
+      svg.appendChild(g);}
+    floatB.forEach(function(r,i){bulb(r,40+i*30);});
+    sunkB.forEach(function(r,i){bulb(r,372-i*30);});
+  }
+  function show(T,live){
+    draw(T);
+    var floaters=RATINGS.filter(function(r){return r>T;});
+    if(!live){out.innerHTML='<span class="big">'+T+'&deg;F</span><br>An example: five bulbs float, five have sunk.';return;}
+    var txt;
+    if(T<RATINGS[0]) txt='Every bulb is floating: it is colder than the thermometer can read.';
+    else if(T>=RATINGS[RATINGS.length-1]) txt='Every bulb has sunk: it is warmer than the thermometer can read.';
+    else txt='The lowest floating bulb reads <strong>'+Math.min.apply(null,floaters)+'&deg;</strong>; the room is between '+(Math.min.apply(null,floaters)-2)+'&deg; and '+Math.min.apply(null,floaters)+'&deg;.';
+    out.innerHTML='<span class="big">'+T.toFixed(1)+'&deg;F</span><br>Indoors at the BlackSword station, right now.<br>'+txt;
+  }
+  show(73,false);
+  fetch(STATION,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
+    var T=j&&j.readings&&j.readings.tempinf; if(typeof T!=='number') throw 0; show(T,true);
+    note.textContent='The model above is set by the live indoor temperature from the station, updated each time the page is opened.';
+  }).catch(function(){ note.textContent='The station could not be reached just now, so the model shows an example.'; });
+})();
+</script>
+
+  <p class="page-foot">&copy; 2026 Marcus Alden Meredith &middot; <a href="entry.html">The Entry Hall</a> &middot; <a href="index.html">The Threshold</a></p>
+  <script src="house.js?v=5"></script>
+</body>
+</html>
