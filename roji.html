@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Roji — The Star Croft</title>
+  <meta name="description" content="The roji of The Star Croft's Tea Garden: the dewy path through the chūmon to the tea house Kochō-an.">
+  <meta property="og:title" content="The Roji — The Star Croft">
+  <meta property="og:image" content="https://marcusaldenmeredith.com/share.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Shippori+Mincho:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=5">
+<style>
+.tea-fig { margin: 1.2rem 0 0.6rem; }
+.tea-fig img { width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; display: block; border: 1px solid rgba(201,162,74,0.3); }
+.tea-fig figcaption { font-size: 0.95rem; font-style: italic; color: var(--gold-dim); margin-top: 0.4rem; }
+.jp { font-family: "Shippori Mincho", serif; }
+.stations { list-style: none; counter-reset: st; margin: 1rem 0; max-width: 46rem; }
+.stations li { counter-increment: st; padding: 0.55rem 0 0.55rem 2.6rem; position: relative; border-bottom: 1px solid rgba(201,162,74,0.15); }
+.stations li::before { content: counter(st, upper-roman); position: absolute; left: 0; top: 0.6rem; color: var(--gold-dim); font-size: 0.85rem; letter-spacing: 0.15em; }
+.stations strong { color: var(--gold-bright); font-weight: 500; }
+.playlist { position: relative; aspect-ratio: 16/9; max-width: 46rem; background: #000; border: 1px solid rgba(201,162,74,0.3); margin: 1rem 0; }
+.playlist iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.hengaku { display: inline-block; margin: 0.4rem 0 1rem; padding: 0.55rem 1.6rem 0.45rem; background: linear-gradient(#2a1d12, #1a120b);
+  border: 1px solid rgba(201,162,74,0.55); box-shadow: inset 0 0 0 4px #1a120b, inset 0 0 0 5px rgba(201,162,74,0.35); }
+.hengaku span { font-family: "Shippori Mincho", serif; font-size: 2.2rem; letter-spacing: 0.4em; color: var(--gold-bright); padding-left: 0.4em; }
+.tsukubai-pause { border: 1px solid rgba(201,162,74,0.35); background: rgba(23,19,13,0.75); padding: 1.1rem 1.3rem; max-width: 46rem; margin: 1.4rem 0; }
+.tsukubai-pause .after { display: none; }
+.tsukubai-pause.rinsed .after { display: block; }
+.tsukubai-pause.rinsed .before { display: none; }
+.principles { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1rem; max-width: 46rem; margin: 1rem 0; }
+.principles div { border: 1px solid rgba(201,162,74,0.3); padding: 0.8rem; text-align: center; }
+.principles .jp { font-size: 2rem; color: var(--gold-bright); display: block; }
+.principles em { color: var(--gold); display: block; }
+.principles small { font-size: 0.9rem; opacity: 0.85; }
+</style>
+</head>
+<body class="fade-in">
+  <div class="study">
+    <nav class="crumbs" aria-label="Where you are"><a href="entry.html">The Star Croft</a><span>&rsaquo;</span><a href="tea-garden.html">The Tea Garden</a><span>&rsaquo;</span>The Roji</nav>
+    <header>
+      <p class="moniker">The Tea Garden &middot; <span class="jp">露地</span></p>
+      <h1>The Roji</h1>
+      <p class="lead">The dewy path: a short walk meant to leave the world behind.</p>
+    </header>
+    <main>
+      <figure class="tea-fig"><img src="tea-roji.webp" width="1536" height="1024" loading="lazy"
+        alt="Looking through a roofed bamboo gate along wet stepping stones in moss toward a small thatched tea house with a glowing low entrance; a waiting bench, a stone water basin with a bamboo ladle, a stone lantern, and red maples at dusk.">
+        <figcaption>Through the ch&umacr;mon, the middle gate, toward the tea house.</figcaption></figure>
+
+      <p><em>Roji</em> means &ldquo;dewy ground.&rdquo; It is not a garden to be looked at but a path to be walked, and the walk is part of the gathering. Moss, stone and evergreen take the place of flowers; nothing should call attention to itself.</p>
+      <p>Before guests arrive the host sprinkles the stones with water, <em>uchimizu</em>, so that they glisten. It tells the guests the tea house is ready, and that the path was prepared for them alone.</p>
+
+      <h2>The way to the tea house</h2>
+      <ol class="stations">
+        <li><strong>The outer roji and the waiting bench.</strong> Guests gather on the <em>machiai</em>, settle themselves, and wait to be called.</li>
+        <li><strong>The ch&umacr;mon, the middle gate.</strong> The host comes to the gate and greets the guests with a silent bow. Beyond it lies the inner garden.</li>
+        <li><strong>The tsukubai.</strong> A low stone basin, so low that one must crouch to use it. Guests rinse their hands and mouth, a small act of purification.</li>
+        <li><strong>The stone lantern.</strong> Its light shows the way at an evening gathering.</li>
+        <li><strong>The nijiriguchi.</strong> A door so small that every guest, whatever his rank, must bow low to crawl in. Samurai left their swords on the rack outside.</li>
+      </ol>
+
+      <div class="tsukubai-pause">
+        <div class="before">
+          <p>Pause at the tsukubai before you go on.</p>
+          <button class="button-door" type="button" data-rinse>Rinse at the basin</button>
+        </div>
+        <div class="after" aria-live="polite">
+          <p>Take up the ladle in the right hand and pour a little over the left; then in the left, over the right. Pour a little into the cupped left hand and rinse the mouth. Last, tip the ladle upright so the water runs down its handle, and set it back on the stone.</p>
+          <p><a href="kocho-an.html">The door is open. Enter Kochō-an &rarr;</a></p>
+        </div>
+      </div>
+
+      <h2>A few fallen leaves</h2>
+      <p>A story is told of Sen no Rikyū. Asked to sweep a garden before a gathering, he found it already swept spotless. He went to a maple and shook it, and let a few red leaves fall across the moss. A garden too perfect, he meant, has forgotten that it is alive.</p>
+
+      <p style="margin-top:2rem;"><a href="tea-studio.html">&larr; The Scholar&rsquo;s Tea Studio</a> &middot; <a href="kocho-an.html">Kochō-an &rarr;</a></p>
+    </main>
+  </div>
+
+  <p class="page-foot">&copy; 2026 Marcus Alden Meredith &middot; <a href="entry.html">The Entry Hall</a> &middot; <a href="index.html">The Threshold</a></p>
+  <script src="house.js?v=5"></script>
+<script>
+(function(){ var b=document.querySelector('[data-rinse]'); if(!b) return;
+  b.addEventListener('click', function(){ b.closest('.tsukubai-pause').classList.add('rinsed'); var a=document.querySelector('.tsukubai-pause .after a'); if(a) a.focus(); }); })();
+</script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kochō-an — The Star Croft</title>
+  <meta name="description" content="Kochō-an, the Hermitage of the Fox and Butterfly: a four-and-a-half-mat tea house in the Urasenke tradition, in The Star Croft's Tea Garden.">
+  <meta property="og:title" content="Kochō-an — The Star Croft">
+  <meta property="og:image" content="https://marcusaldenmeredith.com/share.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Shippori+Mincho:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=5">
+<style>
+.tea-fig { margin: 1.2rem 0 0.6rem; }
+.tea-fig img { width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; display: block; border: 1px solid rgba(201,162,74,0.3); }
+.tea-fig figcaption { font-size: 0.95rem; font-style: italic; color: var(--gold-dim); margin-top: 0.4rem; }
+.jp { font-family: "Shippori Mincho", serif; }
+.stations { list-style: none; counter-reset: st; margin: 1rem 0; max-width: 46rem; }
+.stations li { counter-increment: st; padding: 0.55rem 0 0.55rem 2.6rem; position: relative; border-bottom: 1px solid rgba(201,162,74,0.15); }
+.stations li::before { content: counter(st, upper-roman); position: absolute; left: 0; top: 0.6rem; color: var(--gold-dim); font-size: 0.85rem; letter-spacing: 0.15em; }
+.stations strong { color: var(--gold-bright); font-weight: 500; }
+.playlist { position: relative; aspect-ratio: 16/9; max-width: 46rem; background: #000; border: 1px solid rgba(201,162,74,0.3); margin: 1rem 0; }
+.playlist iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.hengaku { display: inline-block; margin: 0.4rem 0 1rem; padding: 0.55rem 1.6rem 0.45rem; background: linear-gradient(#2a1d12, #1a120b);
+  border: 1px solid rgba(201,162,74,0.55); box-shadow: inset 0 0 0 4px #1a120b, inset 0 0 0 5px rgba(201,162,74,0.35); }
+.hengaku span { font-family: "Shippori Mincho", serif; font-size: 2.2rem; letter-spacing: 0.4em; color: var(--gold-bright); padding-left: 0.4em; }
+.tsukubai-pause { border: 1px solid rgba(201,162,74,0.35); background: rgba(23,19,13,0.75); padding: 1.1rem 1.3rem; max-width: 46rem; margin: 1.4rem 0; }
+.tsukubai-pause .after { display: none; }
+.tsukubai-pause.rinsed .after { display: block; }
+.tsukubai-pause.rinsed .before { display: none; }
+.principles { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1rem; max-width: 46rem; margin: 1rem 0; }
+.principles div { border: 1px solid rgba(201,162,74,0.3); padding: 0.8rem; text-align: center; }
+.principles .jp { font-size: 2rem; color: var(--gold-bright); display: block; }
+.principles em { color: var(--gold); display: block; }
+.principles small { font-size: 0.9rem; opacity: 0.85; }
+</style>
+</head>
+<body class="fade-in">
+  <div class="study">
+    <nav class="crumbs" aria-label="Where you are"><a href="entry.html">The Star Croft</a><span>&rsaquo;</span><a href="tea-garden.html">The Tea Garden</a><span>&rsaquo;</span>Kochō-an</nav>
+    <header>
+      <p class="moniker">The Tea Garden &middot; Chad&omacr;, the Way of Tea</p>
+      <h1>Kochō-an</h1>
+      <div class="hengaku" aria-label="The name plaque: Kochō-an"><span class="jp">狐蝶庵</span></div>
+      <p class="lead">The Hermitage of the Fox and Butterfly.</p>
+    </header>
+    <main>
+      <figure class="tea-fig"><img id="kc-ext" src="kochoan-autumn.webp" width="1536" height="1024"
+        alt="The thatched tea house at dusk among red maples: earthen walls, glowing paper windows, the small low entrance with a flat stone before it, a sword rack, and a bamboo waiting bench.">
+        <figcaption id="kc-ext-cap">Kochō-an in late autumn.</figcaption></figure>
+
+      <h2>The name</h2>
+      <p>My tea room at my old house was four and a half mats, and I called it the House of the Fox and the Butterfly. Here it takes its name in proper form: <span class="jp">狐蝶庵</span>, <em>Kochō-an</em>.</p>
+      <p>The butterfly is Zhuangzi&rsquo;s. He dreamed he was a butterfly, fluttering happily, and woke to find himself Zhuangzi; and then he could not tell whether he was a man who had dreamed of being a butterfly, or a butterfly now dreaming it was a man. The fox is Hyakuj&omacr;&rsquo;s, from the second case of the <em>Mumonkan</em>: an old man who, for one careless answer about cause and effect, lived five hundred lives as a fox until a single word set him free. Between them they hold most of what tea has to teach about attention and illusion.</p>
+
+      <h2>Inside</h2>
+      <figure class="tea-fig"><img id="kc-in" src="kochoan-ro.webp" width="1536" height="1024" loading="lazy"
+        alt="The four-and-a-half-mat tea room in late autumn: an iron kettle steaming in a sunken hearth in the central half-mat, a black raku bowl, whisk, scoop and a black caddy with a gold butterfly, a glazed water jar, a maple branch and chrysanthemum in a bamboo vase, a blank scroll, and a ceramic fox in the alcove.">
+        <figcaption id="kc-in-cap">Ro season, November to April: the kettle in the sunken hearth.</figcaption></figure>
+      <p>The room is a <em>yoj&omacr;han</em>: four tatami laid in a pinwheel around a half mat at the centre. In the alcove, the <em>tokonoma</em>, hang a scroll and a single flower in season, beside a natural post of unsquared wood.</p>
+      <p data-season="ro">From November to April the kettle sits in the <em>ro</em>, a hearth cut into the floor, so the warmth is close to the guests. The opening of the ro in November, <em>robiraki</em>, is the start of the tea year. This season the fox in the alcove is ceramic, as an incense case should be in ro season, and the flower is a maple branch with a single chrysanthemum.</p>
+      <p data-season="furo" hidden>From May to October the floor hearth is closed and the kettle moves to the <em>furo</em>, a portable brazier set away from the guests to spare them its heat. The bowls are wide and shallow so the tea cools quickly, the incense case is lacquered wood, and a hydrangea hangs in a basket in the alcove.</p>
+      <p class="note">The room changes with the year: visit in summer and you will find it set for the furo.</p>
+
+      <p>On the caddy, a gold butterfly; in the alcove, a fox. The House of the Fox and the Butterfly keeps its emblems in every season.</p>
+
+      <h2>Harmony, respect, purity, tranquillity</h2>
+      <p>Sen no Riky&umacr; (1522&ndash;1591), who shaped tea into the form it still has, summed it up in four characters:</p>
+      <div class="principles">
+        <div><span class="jp">和</span><em>wa</em><small>harmony</small></div>
+        <div><span class="jp">敬</span><em>kei</em><small>respect</small></div>
+        <div><span class="jp">清</span><em>sei</em><small>purity</small></div>
+        <div><span class="jp">寂</span><em>jaku</em><small>tranquillity</small></div>
+      </div>
+      <p>For a Zen-Stoic they read almost like a creed: harmony with others and with the season, respect for every guest and every utensil, purity of heart as much as of hands, and the tranquillity that comes when the first three are practised.</p>
+
+      <h2>My path in tea</h2>
+      <p>I studied Chad&omacr; in the Urasenke tradition for many years with Umeda Sensei, and reached the rank of <span class="jp">専任講師</span>, <em>sennin k&omacr;shi</em>, second-degree instructor. My tea name, <em>S&omacr;ka</em>, &ldquo;the Agreeable One,&rdquo; was given to me by Zab&omacr;sai Oiemoto, the sixteenth Grand Master of Urasenke.</p>
+      <p>Circumstances took me away from tea for a time. Unpacking my utensils again, and making a bowl of tea for a friend the proper way, I found the practice waiting for me exactly where I had left it.</p>
+
+      <h2>Still being set out</h2>
+      <p class="note">In preparation.</p>
+      <ul class="links">
+        <li>The d&omacr;gu cabinet<span>My tea utensils, each with its name, maker and season, and its poetic name where it has one.</span></li>
+        <li>The scroll of the month<span>A kakemono and a flower for each month of the tea year.</span></li>
+        <li>Temae on film<span>The whisk, the ladle and the pour, in slow motion.</span></li>
+      </ul>
+
+      <p style="margin-top:2rem;"><a href="roji.html">&larr; The Roji</a> &middot; <a href="tea-garden.html">Return to the Tea Garden</a></p>
+    </main>
+  </div>
+
+  <p class="page-foot">&copy; 2026 Marcus Alden Meredith &middot; <a href="entry.html">The Entry Hall</a> &middot; <a href="index.html">The Threshold</a></p>
+  <script src="house.js?v=5"></script>
+<script>
+(function(){
+  var m = new Date().getMonth() + 1, ro = (m >= 11 || m <= 4);
+  var ext = document.getElementById('kc-ext'), inn = document.getElementById('kc-in');
+  var extCap = document.getElementById('kc-ext-cap'), inCap = document.getElementById('kc-in-cap');
+  if (!ro) {
+    ext.src = 'kochoan-summer.webp';
+    ext.alt = 'The thatched tea house in early summer: fresh green maples, wet stepping stones, hydrangea and iris, a waiting bench, the small glowing entrance and a sword rack.';
+    extCap.textContent = 'Kochō-an in early summer.';
+    inn.src = 'kochoan-furo.webp';
+    inn.alt = 'The four-and-a-half-mat room in summer: the hearth closed, a bronze brazier with an iron kettle on a board, a pale shallow tea bowl, whisk, scoop, a black caddy with a gold butterfly, a hydrangea in a hanging basket, a blank scroll and a lacquered fox.';
+    inCap.innerHTML = 'Furo season, May to October: the hearth closed, the kettle on a portable brazier.';
+  }
+  document.querySelectorAll('[data-season]').forEach(function (el) { el.hidden = (el.getAttribute('data-season') === 'ro') !== ro; });
+})();
+</script>
+</body>
+</html>
