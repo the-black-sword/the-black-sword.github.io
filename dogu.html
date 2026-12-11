@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The D&omacr;gu Cabinet &mdash; Koch&omacr;-an &mdash; The Star Croft</title>
+  <meta name="description" content="The tea utensils of Kochō-an: kettle, water jars, caddies, bowls, whisks and the tea box, each with its name, its ware and its season.">
+  <meta property="og:title" content="The Dōgu Cabinet — The Star Croft">
+  <meta property="og:image" content="https://marcusaldenmeredith.com/dogu-2293.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Shippori+Mincho:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=5">
+<style>
+.jp { font-family: "Shippori Mincho", serif; }
+.study.wide { max-width: 72rem; }
+.cab-toc { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; margin: 1rem 0 0.5rem; font-size: 0.95rem; }
+.cab-toc a { text-decoration: none; }
+.cab-toc .jp { color: var(--gold-dim); }
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.2rem 0 0.4rem; align-items: center; }
+.filters span { color: var(--gold-dim); font-size: 0.9rem; margin-right: 0.3rem; }
+.filters button { background: transparent; color: var(--gold); border: 1px solid rgba(201,162,74,0.4); padding: 0.3rem 0.8rem; font: inherit; font-size: 0.9rem; cursor: pointer; }
+.filters button[aria-pressed="true"], .filters button:hover { background: var(--gold); color: #0b0a08; }
+.filter-note { font-size: 0.9rem; font-style: italic; color: var(--gold-dim); min-height: 1.3em; }
+.cab-sec h2 .jp { color: var(--gold-dim); font-size: 0.85em; margin-right: 0.4rem; }
+.sec-intro { max-width: 46rem; }
+.cabinet { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1.3rem; margin: 1rem 0 2rem; }
+.dogu { border: 1px solid rgba(201,162,74,0.3); background: rgba(23,19,13,0.6); display: flex; flex-direction: column; }
+.dogu[hidden] { display: none; }
+.dogu-img { position: relative; padding: 0; border: 0; background: #0b0a08; cursor: zoom-in; display: block; width: 100%; }
+.dogu-img img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; }
+.dogu-img .turn { position: absolute; right: 0.4rem; bottom: 0.4rem; background: rgba(11,10,8,0.8); color: var(--gold-bright); font-size: 0.75rem; padding: 0.15rem 0.45rem; border: 1px solid rgba(201,162,74,0.4); }
+.dogu-text { padding: 0.75rem 0.9rem 0.9rem; }
+.dogu-text p { margin: 0; }
+.jp-name { font-size: 1.35rem; color: var(--gold-bright); line-height: 1.3; }
+.dogu h3 { font-weight: 500; font-size: 1.05rem; margin: 0.15rem 0 0; color: var(--cream, #efe6d2); line-height: 1.3; }
+.dogu .ro { font-style: italic; color: var(--gold); font-size: 0.95rem; }
+.dogu .ware { font-size: 0.9rem; opacity: 0.85; margin-top: 0.45rem; line-height: 1.4; }
+.dogu .season { display: inline-block; margin-top: 0.5rem; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-dim); border: 1px solid rgba(201,162,74,0.3); padding: 0.05rem 0.45rem; }
+.dogu .dnote { font-size: 0.92rem; margin-top: 0.55rem; line-height: 1.45; }
+dialog.lightbox { border: 1px solid var(--gold-dim); background: #0b0a08; padding: 0; max-width: min(92vw, 900px); }
+dialog.lightbox::backdrop { background: rgba(0,0,0,0.85); }
+dialog.lightbox img { display: block; max-width: 100%; max-height: 82vh; width: auto; height: auto; margin: 0 auto; }
+dialog.lightbox .lb-bar { display: flex; justify-content: space-between; gap: 1rem; padding: 0.5rem 0.8rem; color: var(--gold); font-size: 0.95rem; }
+dialog.lightbox button { background: transparent; border: 1px solid rgba(201,162,74,0.4); color: var(--gold); font: inherit; padding: 0.1rem 0.7rem; cursor: pointer; }
+.toko { border: 1px dashed rgba(201,162,74,0.35); padding: 1rem 1.2rem; max-width: 46rem; }
+</style>
+</head>
+<body class="fade-in">
+  <div class="study wide">
+    <nav class="crumbs" aria-label="Where you are"><a href="entry.html">The Star Croft</a><span>&rsaquo;</span><a href="tea-garden.html">The Tea Garden</a><span>&rsaquo;</span><a href="kocho-an.html">Koch&omacr;-an</a><span>&rsaquo;</span>The D&omacr;gu Cabinet</nav>
+    <header>
+      <p class="moniker">Koch&omacr;-an &middot; <span class="jp">道具棚</span></p>
+      <h1>The D&omacr;gu Cabinet</h1>
+      <p class="lead">The utensils of the tea room, in the order they come into it.</p>
+    </header>
+    <main>
+      <p>For two and a half years these sat in boxes after a move. Unpacking them for this page was like greeting old friends. The file that held most of their histories, the makers, kilns and poetic names, was lost in that same move, so each card says what I know for certain and no more. As papers turn up, the cards will fill in.</p>
+      <p>Tea utensils follow the year. The sunken hearth, the <em>ro</em>, is used from November to April; the portable brazier, the <em>furo</em>, from May to October. Many pieces belong to a season or a single month. The cabinet opens on what is in season today.</p>
+      <nav class="cab-toc" aria-label="Sections"><a href="#kama"><span class="jp">釜・風炉・蓋置</span> Fire and water</a>
+        <a href="#mizusashi"><span class="jp">水指</span> Fresh-water jars</a>
+        <a href="#chaire"><span class="jp">茶入・棗</span> Tea caddies</a>
+        <a href="#chawan"><span class="jp">茶碗</span> Tea bowls</a>
+        <a href="#chasen"><span class="jp">茶筅・茶杓・帛紗</span> Whisk, scoop and silk</a>
+        <a href="#kensui"><span class="jp">建水</span> Waste-water bowls</a>
+        <a href="#chabako"><span class="jp">茶箱</span> The tea box</a></nav>
+      <div class="filters" role="group" aria-label="Show utensils by season">
+        <span>Show:</span>
+        <button data-f="now" aria-pressed="true">In season now</button>
+        <button data-f="all" aria-pressed="false">The whole cabinet</button>
+        <button data-f="ro" aria-pressed="false">Ro</button>
+        <button data-f="furo" aria-pressed="false">Furo</button>
+      </div>
+      <p class="filter-note" id="filter-note" aria-live="polite"></p>
+      <section class="cab-sec" id="kama"><h2><span class="jp">釜・風炉・蓋置</span> Fire and water</h2>
+<p class="sec-intro">The kettle comes first: the host&rsquo;s first act is to lay the fire, and a gathering is sometimes called simply <em>kama o kakeru</em>, &ldquo;hanging the kettle.&rdquo;</p>
+<div class="cabinet">
+<article class="dogu" data-season="all">
+<button class="dogu-img" data-views="[&quot;dogu-2303.webp&quot;, &quot;dogu-2304.webp&quot;]" title="Tap to turn" aria-label="Enlarge: Iron kettle"><img src="dogu-2303.webp" width="900" height="900" loading="lazy" alt="Iron kettle"><span class="turn">&#8635; 2 views</span></button>
+<div class="dogu-text"><p class="jp-name jp">釜</p><h3>Iron kettle</h3><p class="ro">Kama</p>
+<p class="ware">Cast iron, bronze lid with a flower-bud knob</p>
+<p class="season s-all">All year</p>
+<p class="dnote">Shown on its iron trivet with one of its two iron rings, the <em>kan</em>, used to lift it on and off the fire. A flange runs around its waist where it seats in the brazier.</p>
+</div></article>
+<article class="dogu" data-season="furo">
+<button class="dogu-img" data-views="[&quot;dogu-2302.webp&quot;, &quot;dogu-2300.webp&quot;]" title="Tap to turn" aria-label="Enlarge: Electric brazier"><img src="dogu-2302.webp" width="900" height="900" loading="lazy" alt="Electric brazier"><span class="turn">&#8635; 2 views</span></button>
+<div class="dogu-text"><p class="jp-name jp">電熱風炉</p><h3>Electric brazier</h3><p class="ro">Denki-buro</p>
+<p class="ware">Lacquered metal on a black lacquer board</p>
+<p class="season s-furo">Furo season</p>
+<p class="dnote">Shown for what it is. The element inside is moulded to look like a laid charcoal fire, and on the West Coast, where open charcoal is rarely allowed indoors, nearly every tea club uses one.</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Ladle and lid rest"><img src="dogu-2276.webp" width="900" height="900" loading="lazy" alt="Ladle and lid rest"></button>
+<div class="dogu-text"><p class="jp-name jp">柄杓・蓋置</p><h3>Ladle and lid rest</h3><p class="ro">Hishaku &amp; futaoki</p>
+<p class="ware">Bamboo</p>
+<p class="season s-all">All year</p>
+<p class="dnote">The ladle lifts water from kettle and jar; the lid rest takes the kettle lid and, between pours, the ladle itself.</p>
+</div></article>
+<article class="dogu" data-season="ro">
+<button class="dogu-img" aria-label="Enlarge: Bamboo lid rest, node at the middle"><img src="dogu-2277.webp" width="900" height="900" loading="lazy" alt="Bamboo lid rest, node at the middle"></button>
+<div class="dogu-text"><p class="jp-name jp">竹蓋置 中節</p><h3>Bamboo lid rest, node at the middle</h3><p class="ro">Take-futaoki, nakabushi</p>
+<p class="ware">Bamboo</p>
+<p class="season s-ro">Ro season</p>
+<p class="dnote">A section of bamboo with its node near the middle, the form used with the sunken hearth.</p>
+</div></article>
+<article class="dogu" data-season="furo">
+<button class="dogu-img" aria-label="Enlarge: Bamboo lid rest, node at the top"><img src="dogu-2278.webp" width="900" height="900" loading="lazy" alt="Bamboo lid rest, node at the top"></button>
+<div class="dogu-text"><p class="jp-name jp">竹蓋置 天節</p><h3>Bamboo lid rest, node at the top</h3><p class="ro">Take-futaoki, tenbushi</p>
+<p class="ware">Bamboo</p>
+<p class="season s-furo">Furo season</p>
+<p class="dnote">The node sits at the very top, the form used with the brazier.</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Ceramic lid rest"><img src="dogu-2279.webp" width="900" height="900" loading="lazy" alt="Ceramic lid rest"></button>
+<div class="dogu-text"><p class="jp-name jp">蓋置</p><h3>Ceramic lid rest</h3><p class="ro">Futaoki</p>
+<p class="ware">Turquoise glaze with a wave band in relief</p>
+<p class="season s-all">All year</p>
+<p class="dnote">Its waves are the same <em>seigaiha</em>, the blue-sea pattern, as the cloth every piece here was photographed on.</p>
+</div></article>
+</div></section>
+<section class="cab-sec" id="mizusashi"><h2><span class="jp">水指</span> Fresh-water jars</h2>
+<p class="sec-intro">The jar of cold, fresh water stands beside the host through the whole procedure: it refills the kettle and rinses the bowl.</p>
+<div class="cabinet">
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Fresh-water jar, Oribe style"><img src="dogu-2280.webp" width="900" height="900" loading="lazy" alt="Fresh-water jar, Oribe style"></button>
+<div class="dogu-text"><p class="jp-name jp">水指</p><h3>Fresh-water jar, Oribe style</h3><p class="ro">Mizusashi</p>
+<p class="ware">Black glaze over the shoulder, crackled cream body, iron-painted design</p>
+<p class="season s-all">All year</p>
+<p class="dnote">The latticed fan brushed on its side is the same motif as on the green Oribe-style bowl further down, and the two sit well together.</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Fresh-water jar"><img src="dogu-2281.webp" width="900" height="900" loading="lazy" alt="Fresh-water jar"></button>
+<div class="dogu-text"><p class="jp-name jp">水指</p><h3>Fresh-water jar</h3><p class="ro">Mizusashi</p>
+<p class="ware">Stoneware with lug handles, black lacquer lid. Made by <a href="https://www.etsy.com/shop/GuerreroCeramics" rel="noopener">Jeff Guerrero</a>, Pittsburgh, Pennsylvania</p>
+<p class="season s-all">All year</p>
+<p class="dnote">Reserved for me by Jeff early in 2013, when he was first making tea wares. He studies Urasenke tea himself, and it shows in how the jar handles: the lid lifts cleanly and it carries well.</p>
+</div></article>
+<article class="dogu" data-season="furo">
+<button class="dogu-img" aria-label="Enlarge: Blue-and-white fresh-water jar"><img src="dogu-2282.webp" width="900" height="900" loading="lazy" alt="Blue-and-white fresh-water jar"></button>
+<div class="dogu-text"><p class="jp-name jp">染付水指</p><h3>Blue-and-white fresh-water jar</h3><p class="ro">Sometsuke mizusashi</p>
+<p class="ware">Porcelain, underglaze cobalt</p>
+<p class="season s-furo">Furo season</p>
+<p class="dnote">Panels of a river landscape and of chrysanthemums, divided by bands of interlocking circles. Cool blue-and-white suits the warm months.</p>
+</div></article>
+<article class="dogu" data-season="ro">
+<button class="dogu-img" aria-label="Enlarge: Fresh-water jar, dark glaze"><img src="dogu-2283.webp" width="900" height="900" loading="lazy" alt="Fresh-water jar, dark glaze"></button>
+<div class="dogu-text"><p class="jp-name jp">水指</p><h3>Fresh-water jar, dark glaze</h3><p class="ro">Mizusashi</p>
+<p class="ware">Brown-black glaze over the throwing ridges, loop-handled lid</p>
+<p class="season s-ro">Ro season</p>
+<p class="dnote">A warm, dark jar for the hearth months.</p>
+</div></article>
+</div></section>
+<section class="cab-sec" id="chaire"><h2><span class="jp">茶入・棗</span> Tea caddies</h2>
+<p class="sec-intro">Thick tea is kept in a ceramic <em>chaire</em> in its silk bag; thin tea in a lacquered <em>natsume</em>, named for its jujube shape.</p>
+<div class="cabinet">
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Ceramic tea caddy in its silk bag"><img src="dogu-2273.webp" width="900" height="900" loading="lazy" alt="Ceramic tea caddy in its silk bag"></button>
+<div class="dogu-text"><p class="jp-name jp">茶入・仕覆</p><h3>Ceramic tea caddy in its silk bag</h3><p class="ro">Chaire &amp; shifuku</p>
+<p class="ware">Brown-black glaze with an amber band, ivory-coloured lid; brocade bag with green cords</p>
+<p class="season s-all">All year</p>
+<p class="dnote">For thick tea. The bag, the <em>shifuku</em>, is untied and removed before the guests&rsquo; eyes.</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Ceramic tea caddy in its silk bag"><img src="dogu-2274.webp" width="900" height="900" loading="lazy" alt="Ceramic tea caddy in its silk bag"></button>
+<div class="dogu-text"><p class="jp-name jp">茶入・仕覆</p><h3>Ceramic tea caddy in its silk bag</h3><p class="ro">Chaire &amp; shifuku</p>
+<p class="ware">Black glaze with a pale run down one side; gold brocade bag with purple cords</p>
+<p class="season s-all">All year</p>
+<p class="dnote">The run of pale glaze is the caddy&rsquo;s <em>keshiki</em>, its &lsquo;landscape&rsquo;, and is turned toward the guests.</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Black lacquer tea caddy, matte"><img src="dogu-2263.webp" width="900" height="900" loading="lazy" alt="Black lacquer tea caddy, matte"></button>
+<div class="dogu-text"><p class="jp-name jp">黒棗</p><h3>Black lacquer tea caddy, matte</h3><p class="ro">Kuro natsume</p>
+<p class="ware">Black lacquer</p>
+<p class="season s-all">All year</p>
+<p class="dnote">Plain black: the caddy that goes with everything.</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Black lacquer tea caddy, polished"><img src="dogu-2269.webp" width="900" height="900" loading="lazy" alt="Black lacquer tea caddy, polished"></button>
+<div class="dogu-text"><p class="jp-name jp">黒棗</p><h3>Black lacquer tea caddy, polished</h3><p class="ro">Kuro natsume</p>
+<p class="ware">Black lacquer</p>
+<p class="season s-all">All year</p>
+<p class="dnote">The same form in a mirror finish.</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" data-views="[&quot;dogu-2264.webp&quot;, &quot;dogu-2265.webp&quot;]" title="Tap to turn" aria-label="Enlarge: Tea caddy with poem cards"><img src="dogu-2264.webp" width="900" height="900" loading="lazy" alt="Tea caddy with poem cards"><span class="turn">&#8635; 2 views</span></button>
+<div class="dogu-text"><p class="jp-name jp">色紙蒔絵棗</p><h3>Tea caddy with poem cards</h3><p class="ro">Shikishi maki-e natsume</p>
+<p class="ware">Black lacquer, gold and coloured lacquer</p>
+<p class="season s-all">All year</p>
+<p class="dnote">Square poem cards, <em>shikishi</em>, scattered over the lid and body: an orchid, a plum branch and bamboo, among gold strokes like fallen pine needles. Tap the picture to see the lid.</p>
+</div></article>
+<article class="dogu" data-season="autumn">
+<button class="dogu-img" data-views="[&quot;dogu-2266.webp&quot;, &quot;dogu-2268.webp&quot;]" title="Tap to turn" aria-label="Enlarge: Tea caddy with a maple leaf"><img src="dogu-2266.webp" width="900" height="900" loading="lazy" alt="Tea caddy with a maple leaf"><span class="turn">&#8635; 2 views</span></button>
+<div class="dogu-text"><p class="jp-name jp">紅葉蒔絵棗</p><h3>Tea caddy with a maple leaf</h3><p class="ro">Momiji maki-e natsume</p>
+<p class="ware">Black lacquer, gold</p>
+<p class="season s-autumn">Autumn</p>
+<p class="dnote">A single gold maple leaf across the lid, for the autumn months. Tap the picture to see the lid.</p>
+</div></article>
+</div></section>
+<section class="cab-sec" id="chawan"><h2><span class="jp">茶碗</span> Tea bowls</h2>
+<p class="sec-intro">The bowl is the one utensil the guest holds, turns and studies. Most of mine lost their papers in the move; where I know the maker or the giver, I say so.</p>
+<div class="cabinet">
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Black Raku-style bowl"><img src="dogu-2293.webp" width="900" height="900" loading="lazy" alt="Black Raku-style bowl"></button>
+<div class="dogu-text"><p class="jp-name jp">黒楽茶碗</p><h3>Black Raku-style bowl</h3><p class="ro">Kuro raku chawan</p>
+<p class="ware">Hand-built, black glaze</p>
+<p class="season s-all">All year</p>
+<p class="dnote">Shaped by hand rather than thrown, in the manner of the black bowls Chōjirō made to Rikyū&rsquo;s taste.</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Black bowl with silver mottling"><img src="dogu-2255.webp" width="900" height="900" loading="lazy" alt="Black bowl with silver mottling"></button>
+<div class="dogu-text"><p class="jp-name jp">黒茶碗</p><h3>Black bowl with silver mottling</h3><p class="ro">Kuro chawan</p>
+<p class="ware">Black glaze breaking to silver-grey spots</p>
+<p class="season s-all">All year</p>
+</div></article>
+<article class="dogu" data-season="winter">
+<button class="dogu-img" aria-label="Enlarge: Black bowl with a white splash"><img src="dogu-2294.webp" width="900" height="900" loading="lazy" alt="Black bowl with a white splash"></button>
+<div class="dogu-text"><p class="jp-name jp">黒茶碗</p><h3>Black bowl with a white splash</h3><p class="ro">Kuro chawan</p>
+<p class="ware">Matte black, white glaze poured over the rim</p>
+<p class="season s-winter">Winter</p>
+<p class="dnote">Snow on a dark stone.</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Grey speckled bowl"><img src="dogu-2296.webp" width="900" height="900" loading="lazy" alt="Grey speckled bowl"></button>
+<div class="dogu-text"><p class="jp-name jp">茶碗</p><h3>Grey speckled bowl</h3><p class="ro">Chawan</p>
+<p class="ware">Grey glaze flecked with white</p>
+<p class="season s-all">All year</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Bowl with a violet well"><img src="dogu-2262.webp" width="900" height="900" loading="lazy" alt="Bowl with a violet well"></button>
+<div class="dogu-text"><p class="jp-name jp">茶碗</p><h3>Bowl with a violet well</h3><p class="ro">Chawan</p>
+<p class="ware">Brown rim breaking to violet-grey</p>
+<p class="season s-all">All year</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Satin white bowl"><img src="dogu-2256.webp" width="900" height="900" loading="lazy" alt="Satin white bowl"></button>
+<div class="dogu-text"><p class="jp-name jp">白茶碗</p><h3>Satin white bowl</h3><p class="ro">Shiro chawan</p>
+<p class="ware">Stoneware, satin white glaze. Made by <a href="https://www.etsy.com/shop/GuerreroCeramics" rel="noopener">Jeff Guerrero</a>, Pittsburgh, Pennsylvania</p>
+<p class="season s-all">All year</p>
+<p class="dnote">Bought from Jeff in December 2012, one of the first tea bowls he offered. The iron in the clay comes through the glaze as small brown specks.</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Bowl with brushed grasses"><img src="dogu-2260.webp" width="900" height="900" loading="lazy" alt="Bowl with brushed grasses"></button>
+<div class="dogu-text"><p class="jp-name jp">絵茶碗</p><h3>Bowl with brushed grasses</h3><p class="ro">E-chawan</p>
+<p class="ware">Cream crackled glaze, iron-red rim, iron-painted grasses</p>
+<p class="season s-all">All year</p>
+<p class="dnote">The deep thumb-dent near the foot is where the potter&rsquo;s hand pressed the clay, and where your own fingers settle.</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Oribe-style bowl"><img src="dogu-2261.webp" width="900" height="900" loading="lazy" alt="Oribe-style bowl"></button>
+<div class="dogu-text"><p class="jp-name jp">織部茶碗</p><h3>Oribe-style bowl</h3><p class="ro">Oribe chawan</p>
+<p class="ware">Copper-green glaze over the rim, iron-painted lattice</p>
+<p class="season s-all">All year</p>
+<p class="dnote">A gift from my teacher, Umeda Sensei. The style takes its name from Furuta Oribe, Rikyū&rsquo;s pupil, who liked his tea wares bold. Its partner is the Oribe-style water jar above.</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Wood-fired bowl with gold repair"><img src="dogu-2259.webp" width="900" height="900" loading="lazy" alt="Wood-fired bowl with gold repair"></button>
+<div class="dogu-text"><p class="jp-name jp">焼締茶碗</p><h3>Wood-fired bowl with gold repair</h3><p class="ro">Yakishime chawan</p>
+<p class="ware">Wood-fired stoneware, natural ash; <em>kintsugi</em>. Made by <a href="https://www.etsy.com/shop/GuerreroCeramics" rel="noopener">Jeff Guerrero</a>, Pittsburgh, Pennsylvania</p>
+<p class="season s-all">All year</p>
+<p class="dnote">A crack mended with lacquer and gold. In tea a mended bowl is not lessened; the repair becomes part of its story.</p>
+</div></article>
+<article class="dogu" data-season="spring">
+<button class="dogu-img" aria-label="Enlarge: Bowl with blue cherry blossom"><img src="dogu-2257.webp" width="900" height="900" loading="lazy" alt="Bowl with blue cherry blossom"></button>
+<div class="dogu-text"><p class="jp-name jp">桜茶碗</p><h3>Bowl with blue cherry blossom</h3><p class="ro">Sakura chawan</p>
+<p class="ware">Kyoto ware, white glaze, overglaze blossoms</p>
+<p class="season s-spring">Spring</p>
+<p class="dnote">For cherry-blossom time, with its partner below.</p>
+</div></article>
+<article class="dogu" data-season="spring">
+<button class="dogu-img" aria-label="Enlarge: Bowl with pink cherry blossom"><img src="dogu-2258.webp" width="900" height="900" loading="lazy" alt="Bowl with pink cherry blossom"></button>
+<div class="dogu-text"><p class="jp-name jp">桜茶碗</p><h3>Bowl with pink cherry blossom</h3><p class="ro">Sakura chawan</p>
+<p class="ware">Kyoto ware, white glaze, overglaze blossoms</p>
+<p class="season s-spring">Spring</p>
+</div></article>
+<article class="dogu" data-season="winter">
+<button class="dogu-img" aria-label="Enlarge: Tall bowl with red and white plum"><img src="dogu-2291.webp" width="900" height="900" loading="lazy" alt="Tall bowl with red and white plum"></button>
+<div class="dogu-text"><p class="jp-name jp">紅白梅筒茶碗</p><h3>Tall bowl with red and white plum</h3><p class="ro">Kōhaku-bai tsutsu-chawan</p>
+<p class="ware">Kyoto ware, crackled cream glaze, red and white plum, gold mist</p>
+<p class="season s-winter">Winter</p>
+<p class="dnote">Plum blossoms in the cold, before anything else flowers. The tall cylinder shape holds the heat of the tea in the coldest months.</p>
+</div></article>
+<article class="dogu" data-season="newyear">
+<button class="dogu-img" aria-label="Enlarge: Bowl with the auspicious treasures"><img src="dogu-2290.webp" width="900" height="900" loading="lazy" alt="Bowl with the auspicious treasures"></button>
+<div class="dogu-text"><p class="jp-name jp">宝尽し茶碗</p><h3>Bowl with the auspicious treasures</h3><p class="ro">Takara-zukushi chawan</p>
+<p class="ware">Crackled ivory glaze, gold and coloured enamels</p>
+<p class="season s-newyear">New Year</p>
+<p class="dnote">Scrolls and the other lucky treasures, with a gilded border: a bowl for the first tea of the year.</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Bowl with a running horse"><img src="dogu-2292.webp" width="900" height="900" loading="lazy" alt="Bowl with a running horse"></button>
+<div class="dogu-text"><p class="jp-name jp">馬絵茶碗</p><h3>Bowl with a running horse</h3><p class="ro">Uma-e chawan</p>
+<p class="ware">Orange glaze, iron-painted horse, green rope lines</p>
+<p class="season s-all">All year</p>
+<p class="dnote">Bought for the Hatsuchakai, the first tea of the year, in 2014, a Year of the Horse, when I was the host. Twelve years on, 2026 is the Horse&rsquo;s year again, and the bowl takes the place of honour once more.</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" data-views="[&quot;dogu-2299.webp&quot;, &quot;dogu-2297.webp&quot;]" title="Tap to turn" aria-label="Enlarge: Tenmoku bowl on its stand"><img src="dogu-2299.webp" width="900" height="900" loading="lazy" alt="Tenmoku bowl on its stand"><span class="turn">&#8635; 2 views</span></button>
+<div class="dogu-text"><p class="jp-name jp">天目・天目台</p><h3>Tenmoku bowl on its stand</h3><p class="ro">Tenmoku &amp; tenmoku-dai</p>
+<p class="ware">Black-brown glaze with a metal-bound rim; black lacquer stand</p>
+<p class="season s-all">All year</p>
+<p class="dnote">The Chinese-style bowl on its lacquered stand, kept for the formal procedures. The metal band protects the thin rim.</p>
+</div></article>
+</div></section>
+<section class="cab-sec" id="chasen"><h2><span class="jp">茶筅・茶杓・帛紗</span> Whisk, scoop and silk</h2>
+<div class="cabinet">
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Tea scoop and purifying silk"><img src="dogu-2305.webp" width="900" height="900" loading="lazy" alt="Tea scoop and purifying silk"></button>
+<div class="dogu-text"><p class="jp-name jp">茶杓・帛紗</p><h3>Tea scoop and purifying silk</h3><p class="ro">Chashaku &amp; fukusa</p>
+<p class="ware">Bamboo; purple silk</p>
+<p class="season s-all">All year</p>
+<p class="dnote">The scoop has its node at the middle, the form Rikyū settled on. The silk, used to purify the caddy and scoop before the guests, is purple, the colour Urasenke men carry. My dark scoop is still somewhere in a box.</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Hundred-tine whisk"><img src="dogu-2270.webp" width="900" height="900" loading="lazy" alt="Hundred-tine whisk"></button>
+<div class="dogu-text"><p class="jp-name jp">百本立茶筅</p><h3>Hundred-tine whisk</h3><p class="ro">Hyappon-date chasen</p>
+<p class="ware">Bamboo</p>
+<p class="season s-all">All year</p>
+<p class="dnote">A fine whisk, its tines split from a single piece of bamboo.</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Eighty-tine whisk"><img src="dogu-2271.webp" width="900" height="900" loading="lazy" alt="Eighty-tine whisk"></button>
+<div class="dogu-text"><p class="jp-name jp">八十本立茶筅</p><h3>Eighty-tine whisk</h3><p class="ro">Hachijuppon-date chasen</p>
+<p class="ware">Bamboo, Takayama, Nara</p>
+<p class="season s-all">All year</p>
+<p class="dnote">From Takayama in Nara, the village that has made tea whisks for five centuries. The label reads 眞泉園.</p>
+</div></article>
+</div></section>
+<section class="cab-sec" id="kensui"><h2><span class="jp">建水</span> Waste-water bowls</h2>
+<p class="sec-intro">The humblest utensil, carried in last and out first. The kettle&rsquo;s rinse water goes into it, so it never stays for the guests to admire.</p>
+<div class="cabinet">
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Metal waste-water bowl"><img src="dogu-2288.webp" width="900" height="900" loading="lazy" alt="Metal waste-water bowl"></button>
+<div class="dogu-text"><p class="jp-name jp">建水</p><h3>Metal waste-water bowl</h3><p class="ro">Kensui</p>
+<p class="ware">Bronze-coloured metal</p>
+<p class="season s-all">All year</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Ceramic waste-water bowl"><img src="dogu-2289.webp" width="900" height="900" loading="lazy" alt="Ceramic waste-water bowl"></button>
+<div class="dogu-text"><p class="jp-name jp">建水</p><h3>Ceramic waste-water bowl</h3><p class="ro">Kensui</p>
+<p class="ware">Blue glaze over brown, curved-in rim</p>
+<p class="season s-all">All year</p>
+</div></article>
+</div></section>
+<section class="cab-sec" id="chabako"><h2><span class="jp">茶箱</span> The tea box</h2>
+<p class="sec-intro">A whole tea room packed into a box, for tea in the garden, on a journey, or under the moon.</p>
+<div class="cabinet">
+<article class="dogu" data-season="all">
+<button class="dogu-img" data-views="[&quot;dogu-2287.webp&quot;, &quot;dogu-2284.webp&quot;, &quot;dogu-2286.webp&quot;]" title="Tap to turn" aria-label="Enlarge: Tea box with its utensils"><img src="dogu-2287.webp" width="900" height="900" loading="lazy" alt="Tea box with its utensils"><span class="turn">&#8635; 3 views</span></button>
+<div class="dogu-text"><p class="jp-name jp">茶箱</p><h3>Tea box with its utensils</h3><p class="ro">Chabako</p>
+<p class="ware">Black lacquer box and trays; red lacquer caddy and whisk case</p>
+<p class="season s-all">All year</p>
+<p class="dnote">Inside: a bowl in its brocade bag, a red lacquer caddy with gold bamboo, a red whisk case, the small chabako whisk, a scoop in its sleeve, a porcelain cloth case and a little shaker for sugar sweets. Tap the picture to see the box closed, and the trays.</p>
+</div></article>
+<article class="dogu" data-season="all">
+<button class="dogu-img" aria-label="Enlarge: Small whisk for the tea box"><img src="dogu-2272.webp" width="900" height="900" loading="lazy" alt="Small whisk for the tea box"></button>
+<div class="dogu-text"><p class="jp-name jp">茶箱用茶筅</p><h3>Small whisk for the tea box</h3><p class="ro">Chabako-yō chasen</p>
+<p class="ware">Bamboo</p>
+<p class="season s-all">All year</p>
+<p class="dnote">Shorter than a standard whisk, made to fit the whisk case.</p>
+</div></article>
+</div></section>
+      <section class="cab-sec" id="toko"><h2><span class="jp">床</span> The alcove</h2>
+        <div class="toko">
+          <p class="note">In preparation.</p>
+          <p>The scrolls, flower vases and incense cases belong to the <em>tokonoma</em>, the alcove, and will have their own place here once they are hung and photographed. The fire tongs and their stand will join the kettle.</p>
+        </div>
+      </section>
+      <p style="margin-top:2rem;"><a href="kocho-an.html">&larr; Koch&omacr;-an</a> &middot; <a href="tea-garden.html">Return to the Tea Garden</a></p>
+    </main>
+  </div>
+  <dialog class="lightbox" id="lb" aria-label="Enlarged view">
+    <img id="lb-img" src="" alt="">
+    <div class="lb-bar"><span id="lb-cap"></span><span><button id="lb-turn" type="button">Turn</button> <button id="lb-close" type="button">Close</button></span></div>
+  </dialog>
+  <p class="page-foot">&copy; 2026 Marcus Alden Meredith &middot; <a href="entry.html">The Entry Hall</a> &middot; <a href="index.html">The Threshold</a></p>
+  <script src="house.js?v=5"></script>
+<script>
+(function(){
+  var m = new Date().getMonth() + 1;
+  var ro = (m >= 11 || m <= 4);
+  var nowTags = ['all', ro ? 'ro' : 'furo'];
+  if (m === 3 || m === 4) nowTags.push('spring');
+  if (m >= 9 && m <= 11) nowTags.push('autumn');
+  if (m === 12 || m <= 2) nowTags.push('winter');
+  if (m === 1) nowTags.push('newyear');
+  var names = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var cards = document.querySelectorAll('.dogu'), note = document.getElementById('filter-note');
+  function show(f){
+    var shown = 0;
+    cards.forEach(function(c){
+      var s = c.getAttribute('data-season');
+      var ok = f === 'all' ? true : f === 'now' ? nowTags.indexOf(s) >= 0 : (s === f || s === 'all');
+      c.hidden = !ok; if (ok) shown++;
+    });
+    document.querySelectorAll('.cab-sec').forEach(function(sec){
+      var any = sec.querySelector('.dogu:not([hidden])') || !sec.querySelector('.dogu');
+      sec.hidden = !any;
+    });
+    document.querySelectorAll('.filters button').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-f') === f); });
+    note.textContent = f === 'now' ? shown + ' pieces in season for ' + names[m-1] + ' (' + (ro ? 'ro' : 'furo') + ' season).'
+      : f === 'all' ? 'All ' + shown + ' pieces.' : shown + ' pieces for the ' + f + ' season, including those used all year.';
+  }
+  document.querySelectorAll('.filters button').forEach(function(b){ b.addEventListener('click', function(){ show(b.getAttribute('data-f')); }); });
+  show('now');
+
+  var lb = document.getElementById('lb'), lbImg = document.getElementById('lb-img'), lbCap = document.getElementById('lb-cap'), lbTurn = document.getElementById('lb-turn');
+  var views = [], vi = 0;
+  function setView(){ lbImg.src = views[vi]; lbTurn.hidden = views.length < 2; }
+  document.querySelectorAll('.dogu-img').forEach(function(b){
+    b.addEventListener('click', function(){
+      var img = b.querySelector('img');
+      views = b.dataset.views ? JSON.parse(b.dataset.views) : [img.getAttribute('src')];
+      vi = 0; setView(); lbImg.alt = img.alt;
+      lbCap.textContent = b.closest('.dogu').querySelector('h3').textContent;
+      if (lb.showModal) lb.showModal(); else window.open(views[0]);
+    });
+  });
+  lbTurn.addEventListener('click', function(){ vi = (vi + 1) % views.length; setView(); });
+  document.getElementById('lb-close').addEventListener('click', function(){ lb.close(); });
+  lb.addEventListener('click', function(e){ if (e.target === lb) lb.close(); });
+})();
+</script>
+</body>
+</html>
