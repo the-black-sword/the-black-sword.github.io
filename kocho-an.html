@@ -44,6 +44,17 @@
 .rm-player[hidden] { display: none; }
 .rm-player iframe { width: 100%; height: 100%; border: 0; display: block; }
 .rm-fallback { font-size: 0.92rem; margin: 0.4rem 0 0; }
+.temae-film { max-width: 46rem; margin: 1rem 0; }
+.tf-facade { position: relative; display: block; width: 100%; aspect-ratio: 16/9; padding: 0; border: 1px solid rgba(201,162,74,0.35); background: #000 center/cover no-repeat; cursor: pointer; }
+.tf-facade::after { content: ""; position: absolute; inset: 0; background: rgba(11,10,8,0.45); }
+.tf-facade span { position: absolute; z-index: 1; left: 50%; top: 50%; transform: translate(-50%,-50%); color: var(--gold-bright); border: 1px solid var(--gold); background: rgba(11,10,8,0.7); padding: 0.6rem 1.2rem; font-family: "EB Garamond", serif; font-size: 1.1rem; letter-spacing: 0.04em; }
+.tf-facade:hover span, .tf-facade:focus-visible span { background: var(--gold); color: #0b0a08; }
+.tf-frame { position: relative; aspect-ratio: 16/9; border: 1px solid rgba(201,162,74,0.35); background: #000; }
+.tf-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.tf-meta { font-size: 0.95rem; margin-top: 0.4rem; }
+.tf-meta a { margin-right: 1rem; }
+.look-for { max-width: 46rem; }
+.look-for li { margin: 0.3rem 0; }
 </style>
 </head>
 <body class="fade-in">
@@ -77,6 +88,20 @@
 
       <p>On the caddy, a gold butterfly; in the alcove, a fox. The House of the Fox and the Butterfly keeps its emblems in every season.</p>
 
+      <h2>Temae: the host&rsquo;s procedure</h2>
+      <p>The set sequence by which the host prepares tea is called <em>temae</em>, &ldquo;in front of the hands.&rdquo; Every movement is fixed, so that host and guests can stop thinking about what comes next and simply be present. The film below shows <em>usucha</em>, thin tea, in the Urasenke manner, the procedure every student learns first. It changes with the season, as the room does.</p>
+      <div class="temae-film" id="temae-film">
+        <button class="tf-facade" type="button" id="tf-facade"><span id="tf-label">&#9654; Watch the temae</span></button>
+        <p class="tf-meta"><span id="tf-cap"></span><br><a id="tf-yt" href="#" rel="noopener">Watch on YouTube</a><a id="tf-other" href="#">See the other season&rsquo;s temae</a></p>
+      </div>
+      <p>Some things to watch for:</p>
+      <ul class="look-for">
+        <li>The host folds the silk <em>fukusa</em> and wipes the caddy and scoop: purifying them in front of the guests.</li>
+        <li>The ladle: how it is held like a mirror, how water is poured so it barely sounds.</li>
+        <li>The whisking, quick and light, finishing with a lift from the centre of the foam.</li>
+        <li>The bows between host and guests, and the guest turning the bowl so as not to drink from its front.</li>
+      </ul>
+
       <h2>Harmony, respect, purity, tranquillity</h2>
       <p>Sen no Riky&umacr; (1522&ndash;1591), who shaped tea into the form it still has, summed it up in four characters:</p>
       <div class="principles">
@@ -98,7 +123,7 @@
       <p class="note">In preparation.</p>
       <ul class="links">
         <li>The scroll of the month<span>A kakemono and a flower for each month of the tea year.</span></li>
-        <li>Temae on film<span>The whisk, the ladle and the pour, in slow motion.</span></li>
+        <li>My own temae in slow motion<span>The whisk, the ladle and the pour, filmed in my own tea space once it is set up.</span></li>
       </ul>
 
       <p style="margin-top:2rem;"><a href="roji.html">&larr; The Roji</a> &middot; <a href="tea-garden.html">Return to the Tea Garden</a></p>
@@ -107,6 +132,36 @@
 
   <p class="page-foot">&copy; 2026 Marcus Alden Meredith &middot; <a href="entry.html">The Entry Hall</a> &middot; <a href="index.html">The Threshold</a></p>
   <script src="house.js?v=5"></script>
+<script>
+(function(){
+  var m = new Date().getMonth() + 1, ro = (m >= 11 || m <= 4);
+  var F = {
+    ro:   { id: 'i_mw4SSF4Qg', still: 'kochoan-ro.webp',   label: '&#9654; Watch the ro temae',
+            cap: 'Ro season: usucha temae at the sunken hearth, in a small room much like this one.' },
+    furo: { id: 'fmukjUoevf4', still: 'kochoan-furo.webp', label: '&#9654; Watch the furo temae',
+            cap: 'Furo season: usucha temae at the brazier, with host and two guests, filmed from several angles.' }
+  };
+  var cur = ro ? 'ro' : 'furo';
+  var box = document.getElementById('temae-film'), fac = document.getElementById('tf-facade');
+  var other = document.getElementById('tf-other');
+  function show(k){
+    cur = k; var f = F[k];
+    var frame = box.querySelector('.tf-frame'); if (frame) { frame.remove(); fac.hidden = false; }
+    fac.style.backgroundImage = 'url(' + f.still + ')';
+    document.getElementById('tf-label').innerHTML = f.label;
+    document.getElementById('tf-cap').textContent = f.cap;
+    document.getElementById('tf-yt').href = 'https://www.youtube.com/watch?v=' + f.id;
+    other.innerHTML = k === 'ro' ? 'See the furo temae (May&ndash;October)' : 'See the ro temae (November&ndash;April)';
+  }
+  fac.addEventListener('click', function(){
+    var d = document.createElement('div'); d.className = 'tf-frame';
+    d.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + F[cur].id + '?autoplay=1&rel=0&playsinline=1" title="Urasenke usucha temae, ' + cur + ' season" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+    fac.hidden = true; fac.after(d);
+  });
+  other.addEventListener('click', function(e){ e.preventDefault(); show(cur === 'ro' ? 'furo' : 'ro'); });
+  show(cur);
+})();
+</script>
 <script>
 (function(){
   var m = new Date().getMonth() + 1, k;
