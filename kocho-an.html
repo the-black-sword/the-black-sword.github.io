@@ -34,6 +34,16 @@
 .principles .jp { font-size: 2rem; color: var(--gold-bright); display: block; }
 .principles em { color: var(--gold); display: block; }
 .principles small { font-size: 0.9rem; opacity: 0.85; }
+.room-sound { border: 1px solid rgba(201,162,74,0.35); background: rgba(23,19,13,0.75); padding: 0.9rem 1.1rem; max-width: 46rem; margin: 1.2rem 0; }
+.room-sound h2 { font-size: 1.1rem; margin: 0 0 0.3rem; }
+.rm { margin-top: 0.7rem; }
+.rm-btn { background: transparent; color: var(--gold); border: 1px solid rgba(201,162,74,0.45); font: inherit; padding: 0.35rem 0.9rem; cursor: pointer; }
+.rm-btn:hover, .rm-btn[aria-pressed="true"] { background: var(--gold); color: #0b0a08; }
+.rm-desc { font-size: 0.92rem; font-style: italic; color: var(--gold-dim); margin: 0.3rem 0 0; }
+.rm-player { margin-top: 0.6rem; max-width: 320px; aspect-ratio: 16/9; border: 1px solid rgba(201,162,74,0.3); background: #000; }
+.rm-player[hidden] { display: none; }
+.rm-player iframe { width: 100%; height: 100%; border: 0; display: block; }
+.rm-fallback { font-size: 0.92rem; margin: 0.4rem 0 0; }
 </style>
 </head>
 <body class="fade-in">
@@ -45,6 +55,8 @@
       <div class="hengaku" aria-label="The name plaque: Kochō-an"><span class="jp">狐蝶庵</span></div>
       <p class="lead">The Hermitage of the Fox and Butterfly.</p>
     </header>
+      <aside class="room-sound" aria-label="Sounds of the room"><h2>Sounds of the room</h2><p>The true music of the tea room is the kettle. Tea people call its simmer <span class="jp">松風</span>, <em>matsukaze</em>, wind in the pines, and guests listen for it. With it, if you wish, a koto piece for the season.</p><div class="rm" data-vid="5f6dxtEvG_8" data-vol="12" data-loop="1"><button class="rm-btn" type="button" aria-pressed="false" data-pause="&#10074;&#10074; Quiet the kettle">&#9835; Listen to the kettle</button><p class="rm-desc">Recorded beside the kettle, as the host hears it; it plays softly.</p><div class="rm-player" hidden></div><p class="rm-fallback" hidden><a href="https://www.youtube.com/watch?v=5f6dxtEvG_8" rel="noopener">Listen on YouTube &rarr;</a></p></div><div id="koto-slot"></div></aside>
+
     <main>
       <figure class="tea-fig"><img id="kc-ext" src="kochoan-autumn.webp" width="1536" height="1024"
         alt="The thatched tea house at dusk among red maples: earthen walls, glowing paper windows, the small low entrance with a flat stone before it, a sword rack, and a bamboo waiting bench.">
@@ -95,6 +107,55 @@
 
   <p class="page-foot">&copy; 2026 Marcus Alden Meredith &middot; <a href="entry.html">The Entry Hall</a> &middot; <a href="index.html">The Threshold</a></p>
   <script src="house.js?v=5"></script>
+<script>
+(function(){
+  var m = new Date().getMonth() + 1, k;
+  if (m <= 2) k = ['404tSfsP3eI', '&#9835; Koto for New Year: <em>Haru no Umi</em>', 'Miyagi Michio&rsquo;s <em>The Sea in Spring</em> (1929), for koto and shakuhachi.'];
+  else if (m <= 4) k = ['n6VYaWamX3Y', '&#9835; Koto for the blossoms: <em>Sakura</em>', 'The old cherry-blossom song, for March and April.'];
+  else k = ['sahd3fzCdZg', '&#9835; Koto: <em>Rokudan no Shirabe</em>', '<span class="jp">六段の調</span>, the Six Steps, the classic of the koto repertoire.'];
+  document.getElementById('koto-slot').outerHTML =
+    '<div class="rm" data-vid="' + k[0] + '" data-vol="45"><button class="rm-btn" type="button" aria-pressed="false" data-pause="&#10074;&#10074; Pause the koto">' + k[1] + '</button>' +
+    '<p class="rm-desc">' + k[2] + '</p><div class="rm-player" hidden></div>' +
+    '<p class="rm-fallback" hidden><a href="https://www.youtube.com/watch?v=' + k[0] + '" rel="noopener">Listen on YouTube &rarr;</a></p></div>';
+})();
+</script>
+<script>
+(function(){
+  var apiReady = null;
+  function loadApi(){
+    if (apiReady) return apiReady;
+    apiReady = new Promise(function(res){
+      if (window.YT && YT.Player) return res();
+      var prev = window.onYouTubeIframeAPIReady;
+      window.onYouTubeIframeAPIReady = function(){ if (prev) prev(); res(); };
+      var s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; document.head.appendChild(s);
+    });
+    return apiReady;
+  }
+  document.querySelectorAll('.rm').forEach(function(box){
+    var btn = box.querySelector('.rm-btn'), slot = box.querySelector('.rm-player'), fb = box.querySelector('.rm-fallback');
+    var vid = box.dataset.vid, vol = parseInt(box.dataset.vol || '50', 10), player = null, playing = false;
+    var labelPlay = btn.innerHTML, labelPause = btn.dataset.pause || 'Pause';
+    function set(p){ playing = p; btn.setAttribute('aria-pressed', p); btn.innerHTML = p ? labelPause : labelPlay; }
+    btn.addEventListener('click', function(){
+      if (player) { if (playing) { player.pauseVideo(); set(false); } else { player.playVideo(); set(true); } return; }
+      slot.hidden = false; btn.disabled = true;
+      var div = document.createElement('div'); slot.appendChild(div);
+      loadApi().then(function(){
+        player = new YT.Player(div, {
+          host: 'https://www.youtube-nocookie.com', videoId: vid, width: '320', height: '180',
+          playerVars: { autoplay: 1, rel: 0, playsinline: 1, loop: box.dataset.loop ? 1 : 0, playlist: box.dataset.loop ? vid : undefined },
+          events: {
+            onReady: function(e){ e.target.setVolume(vol); e.target.playVideo(); btn.disabled = false; set(true); },
+            onStateChange: function(e){ if (e.data === 1) set(true); else if (e.data === 2 || e.data === 0) set(false); },
+            onError: function(){ slot.hidden = true; btn.disabled = false; btn.hidden = true; fb.hidden = false; }
+          }
+        });
+      });
+    });
+  });
+})();
+</script>
 <script>
 (function(){
   var m = new Date().getMonth() + 1, ro = (m >= 11 || m <= 4);
